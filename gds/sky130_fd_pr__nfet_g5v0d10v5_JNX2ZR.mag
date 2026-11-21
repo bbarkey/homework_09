@@ -1,7 +1,7 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1794687099
+timestamp 1795297226
 << error_p >>
 rect 806 -513 840 -509
 << pwell >>
@@ -42,14 +42,10 @@ rect -852 -447 -840 447
 rect -806 -447 -794 447
 rect -852 -497 -794 -447
 rect 794 -497 852 497
-rect -852 -509 852 -497
-rect -852 -543 -744 -509
-rect 744 -543 852 -509
-rect -852 -555 852 -543
+rect -852 -555 852 -497
 << mvpsubdiffcont >>
 rect -744 509 744 543
 rect -840 -447 -806 447
-rect -744 -543 744 -509
 << poly >>
 rect -658 405 -258 421
 rect -658 371 -642 405
@@ -108,9 +104,9 @@ rect 184 -405 200 -371
 rect 258 -405 274 -371
 rect 642 -405 658 -371
 rect -840 -509 -806 -447
-rect -840 -543 -744 -509
-rect 744 -513 806 -509
-rect 744 -543 840 -513
+rect -840 -543 -745 -509
+rect 745 -513 806 -509
+rect 745 -543 840 -513
 << viali >>
 rect 698 393 742 453
 rect -704 -321 -670 321
@@ -139,7 +135,7 @@ rect 664 -321 670 321
 rect 704 -321 710 321
 rect 664 -333 710 -321
 << labels >>
-rlabel mvpsubdiffcont 0 -526 0 -526 0 B
+rlabel mvpsubdiff 0 -526 0 -526 0 B
 port 1 nsew
 rlabel mvndiffc -687 0 -687 0 0 D0
 port 2 nsew

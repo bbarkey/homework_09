@@ -1,117 +1,123 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1795222465
+timestamp 1795298477
+<< error_s >>
+rect 426 -8469 1457 -8152
+rect 26 -8869 1057 -8552
+<< metal1 >>
+rect 1541 -10842 1585 -10435
+rect 1534 -10964 1780 -10842
 use b_m1_m2  m1_m2
-timestamp 1794687483
-transform 1 0 177 0 1 1320
+timestamp 1795297226
+transform 1 0 365 0 1 -11112
 box -177 -1320 1339 1786
 use b_m3_m4  m3_m4
-timestamp 1794687883
-transform 1 0 1729 0 1 1361
-box -133 -1362 1383 1778
+timestamp 1795297554
+transform 1 0 1707 0 1 -11070
+box -133 -1362 1383 1744
 use b_m5_m6  m5_m6
 timestamp 1794960463
-transform 1 0 2275 0 1 5026
+transform 1 0 931 0 1 -7551
 box -505 -918 755 840
 use b_m5_m6  m7_m8
 timestamp 1794960463
-transform -1 0 3735 0 1 5026
+transform -1 0 2391 0 1 -7551
 box -505 -918 755 840
 use c_m9  m9_m10
 timestamp 1795207178
-transform 1 0 3595 0 1 -323
+transform 1 0 3967 0 1 -7685
 box -77 -95 3585 1153
 use c_m11  m11
 timestamp 1795040257
-transform 1 0 6053 0 1 4599
+transform 1 0 5979 0 1 -4013
 box -83 -93 911 1155
 use c_m12  m12
 timestamp 1795050426
-transform 1 0 5369 0 1 2939
+transform 1 0 5295 0 1 -5673
 box -95 -95 1499 1153
 use c_m11  m13
 timestamp 1795040257
-transform 1 0 7605 0 1 4765
+transform 1 0 7531 0 1 -3847
 box -83 -93 911 1155
 use c_m12  m14
 timestamp 1795050426
-transform -1 0 8773 0 1 2985
+transform -1 0 8699 0 1 -5627
 box -95 -95 1499 1153
 use c_m15_m17  m15
 timestamp 1795222465
-transform 1 0 6371 0 1 -2109
+transform 1 0 5391 0 1 -11549
 box -77 -47 1439 1145
 use c_m16  m16
 timestamp 1795041715
-transform 1 0 6617 0 1 -2819
+transform 1 0 5637 0 1 -12259
 box -49 -59 667 501
 use c_m15_m17  m17
 timestamp 1795222465
-transform -1 0 9483 0 1 -2073
+transform -1 0 8503 0 1 -11513
 box -77 -47 1439 1145
 use c_m16  m18
 timestamp 1795041715
-transform -1 0 8413 0 1 -2823
+transform -1 0 7433 0 1 -12263
 box -49 -59 667 501
 use c_m19  m19
 timestamp 1795121532
-transform 1 0 7595 0 1 177
+transform 1 0 6993 0 1 -10001
 box -95 -95 1609 1785
 use c_m20  m20
 timestamp 1795135273
-transform 1 0 9513 0 1 -661
+transform 1 0 7813 0 1 -12389
 box -37 -61 579 733
 use c_m21  m21
 timestamp 1795110168
-transform -1 0 10945 0 -1 5711
+transform -1 0 10447 0 -1 -2857
 box -65 -99 859 2681
 use c_m21  m22
 timestamp 1795110168
-transform 1 0 11541 0 1 3115
+transform 1 0 10957 0 1 -1237
 box -65 -99 859 2681
 use c_m23  m23
 timestamp 1795113045
-transform 1 0 11031 0 1 363
+transform 1 0 8935 0 1 -10033
 box -77 -45 1549 1779
 use c_m24  m24
 timestamp 1795110755
-transform -1 0 13769 0 1 4897
+transform -1 0 12923 0 1 -3187
 box -89 -91 665 625
 use c_m25b  m25
 timestamp 1795112134
-transform 1 0 13583 0 1 1387
+transform 1 0 10891 0 1 -9283
 box -51 -67 1865 2705
 use c_m25b  m26
 timestamp 1795112134
-transform 1 0 13653 0 1 -1841
+transform 1 0 10983 0 1 -12327
 box -51 -67 1865 2705
 use c_m27  m27
 timestamp 1795136699
-transform 1 0 16093 0 1 2929
+transform 1 0 16821 0 1 -7029
 box -73 -95 1121 1153
 use c_m28  m28
 timestamp 1795137345
-transform 1 0 16097 0 1 1301
+transform 1 0 16825 0 1 -8657
 box -77 -45 1039 1147
 use b_m31_m32  m31_m32
 timestamp 1795040862
-transform 1 0 4946 0 1 -2908
+transform 1 0 3826 0 1 -12388
 box -216 2 966 1608
 use b_m33_m30  m33_m30
 timestamp 1795222465
-transform 1 0 3674 0 1 1084
+transform 1 0 3592 0 1 -10190
 box 18 4 2920 1196
 use c_mr1  mr1
 timestamp 1794958694
-transform 1 0 -2331 0 1 123
+transform 1 0 -218 0 1 -10079
 box -63 -57 703 753
 use c_mr2  mr2
-timestamp 1794959337
-transform -1 0 -1807 0 -1 3939
+timestamp 1795298477
+transform -1 0 340 0 -1 -8641
 box -69 -89 625 527
 use c_mr2  mr3
-timestamp 1794959337
-transform -1 0 789 0 -1 3941
+timestamp 1795298477
+transform -1 0 988 0 -1 -8641
 box -69 -89 625 527
 << end >>
