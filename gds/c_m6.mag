@@ -1,7 +1,7 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1794960463
+timestamp 1795299803
 << locali >>
 rect 131 852 173 888
 rect 922 852 964 888
@@ -54,8 +54,8 @@ flabel viali 116 958 116 958 0 FreeSans 800 0 0 0 D
 port 0 nsew
 flabel viali 954 788 954 788 0 FreeSans 800 0 0 0 G
 port 1 nsew
-flabel viali 968 100 968 100 0 FreeSans 800 0 0 0 S
-port 2 nsew
 flabel locali 546 8 546 8 0 FreeSans 800 0 0 0 B
 port 3 nsew
+flabel viali 968 100 968 100 0 FreeSans 800 0 0 0 S
+port 2 nsew
 << end >>

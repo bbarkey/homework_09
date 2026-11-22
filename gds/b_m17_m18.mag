@@ -1,0 +1,44 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1795309171
+<< pwell >>
+rect 1196 248 1234 250
+<< mvpsubdiff >>
+rect 859 414 933 472
+rect 1273 414 1347 472
+rect 859 364 917 414
+rect 859 -64 871 364
+rect 905 -64 917 364
+rect 859 -114 917 -64
+rect 1289 364 1347 414
+rect 1289 -64 1301 364
+rect 1335 -64 1347 364
+rect 1289 -114 1347 -64
+rect 859 -172 933 -114
+rect 1273 -172 1347 -114
+<< mvpsubdiffcont >>
+rect 871 -64 905 364
+rect 1301 -64 1335 364
+<< locali >>
+rect 871 426 933 460
+rect 1273 426 1335 460
+rect 871 364 905 426
+rect 871 -126 905 -64
+rect 1301 364 1335 426
+rect 1301 -126 1335 -64
+rect 871 -160 933 -126
+rect 1273 -160 1335 -126
+<< metal1 >>
+rect 1224 250 1270 740
+rect 1196 248 1270 250
+rect 1162 194 1270 248
+use c_m15_m17  c_m15_m17_0
+timestamp 1795222465
+transform 1 0 901 0 1 571
+box -77 -47 1439 1145
+use c_m16  c_m16_0
+timestamp 1795309171
+transform 0 1 882 -1 0 459
+box -49 -59 667 501
+<< end >>

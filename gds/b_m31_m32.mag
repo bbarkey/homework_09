@@ -1,7 +1,7 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1795040862
+timestamp 1795308624
 << metal1 >>
 rect 270 386 450 646
 rect 262 384 450 386
@@ -12,7 +12,7 @@ timestamp 1795040790
 transform -1 0 901 0 1 497
 box -65 -65 1117 1111
 use c_m32  c_m32_0
-timestamp 1795040862
+timestamp 1795308624
 transform -1 0 652 0 1 67
 box -65 -65 651 495
 << end >>

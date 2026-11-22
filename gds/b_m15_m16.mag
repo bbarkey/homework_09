@@ -1,0 +1,29 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1795309551
+<< mvpsubdiff >>
+rect 1660 188 1718 204
+rect 2246 188 2304 204
+rect 1660 176 2304 188
+rect 1660 142 1768 176
+rect 2196 142 2304 176
+rect 1660 130 2304 142
+<< mvpsubdiffcont >>
+rect 1768 142 2196 176
+<< locali >>
+rect 1672 176 1706 204
+rect 2258 176 2292 204
+rect 1672 142 1768 176
+rect 2196 142 2292 176
+<< metal1 >>
+rect 1895 437 1969 737
+use c_m15_m17  c_m15_m17_0
+timestamp 1795222465
+transform 1 0 901 0 1 571
+box -77 -47 1439 1145
+use c_m16  c_m16_0
+timestamp 1795309171
+transform 1 0 1673 0 1 153
+box -49 -59 667 501
+<< end >>
