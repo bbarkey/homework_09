@@ -1,18 +1,9 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1795308522
+timestamp 1795381935
 << error_p >>
-rect -126 92 -96 96
-rect -126 88 -84 92
-rect -74 88 -70 100
-rect -56 88 -42 100
-rect -126 82 -64 88
-rect -126 80 -90 82
-rect -126 68 -104 80
-rect -96 68 -90 80
-rect -98 -74 -70 68
-rect -96 -80 -90 -74
+rect -232 310 -164 311
 << pwell >>
 rect -280 -358 280 358
 << mvnmos >>
@@ -56,18 +47,21 @@ rect -50 -188 50 -172
 rect -34 138 34 172
 rect -34 -172 34 -138
 << locali >>
-rect -198 276 -136 310
-rect 136 276 198 310
+rect -232 277 -136 310
+rect -198 276 -136 277
+rect 136 276 232 310
 rect -50 138 -34 172
 rect 34 138 50 172
 rect -96 88 -62 104
 rect -96 -104 -62 -88
+rect -21 -138 21 138
 rect 62 88 96 104
 rect 62 -104 96 -88
 rect -50 -172 -34 -138
 rect 34 -172 50 -138
-rect -198 -310 -136 -276
-rect 136 -310 198 -276
+rect -232 -276 -198 -275
+rect -232 -310 -136 -276
+rect 136 -310 232 -276
 << viali >>
 rect -34 138 34 172
 rect -96 -88 -62 88
@@ -78,13 +72,10 @@ rect -46 172 46 178
 rect -46 138 -34 172
 rect 34 138 46 172
 rect -46 132 46 138
-rect -70 88 -56 100
-rect -104 68 -96 80
-rect -104 -74 -98 68
-rect -104 -88 -96 -74
+rect -102 88 -56 100
+rect -102 -88 -96 88
 rect -62 -88 -56 88
-rect -104 -94 -56 -88
-rect -102 -100 -56 -94
+rect -102 -100 -56 -88
 rect 56 88 102 100
 rect 56 -88 62 88
 rect 96 -88 102 88
@@ -93,15 +84,6 @@ rect -46 -138 46 -132
 rect -46 -172 -34 -138
 rect 34 -172 46 -138
 rect -46 -178 46 -172
-<< labels >>
-rlabel mvpsubdiffcont 0 -293 0 -293 0 B
-port 1 nsew
-rlabel mvndiffc -79 0 -79 0 0 D
-port 2 nsew
-rlabel mvndiffc 79 0 79 0 0 S
-port 3 nsew
-rlabel polycont 0 155 0 155 0 G
-port 4 nsew
 << properties >>
 string FIXED_BBOX -215 -293 215 293
 string gencell sky130_fd_pr__nfet_g5v0d10v5
