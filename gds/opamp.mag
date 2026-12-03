@@ -1,7 +1,7 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1796192381
+timestamp 1796256566
 << nwell >>
 rect 7008 -5985 7490 -5404
 rect 10196 -5884 11568 -5819
@@ -533,10 +533,6 @@ use b_m17_m18  b_m17_m18_0
 timestamp 1795381935
 transform -1 0 8408 0 1 -12358
 box 823 -208 2340 1716
-use c_cap1_cap2  c_cap1_cap2_0
-timestamp 1796192091
-transform 1 0 20610 0 1 -7194
-box -6080 -5662 5450 5242
 use b_m1_m2  m1_m2
 timestamp 1795297226
 transform 1 0 365 0 1 -11112

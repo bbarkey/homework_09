@@ -800,5 +800,5 @@ C {ipin.sym} -180 -420 1 0 {name=p4 lab=VDD
 C {ipin.sym} -210 260 3 0 {name=p5 lab=GND
 
 }
-C {sky130_fd_pr/cap_mim_m3_2.sym} 740 -70 0 0 {name=C2 model=cap_mim_m3_2 W=25 L=25 MF=4 spiceprefix=X}
-C {sky130_fd_pr/cap_mim_m3_2.sym} 740 -160 0 0 {name=C1 model=cap_mim_m3_2 W=25 L=25 MF=4 spiceprefix=X}
+C {sky130_fd_pr/cap_mim_m3_2.sym} 740 -70 0 0 {name=C2 model=cap_mim_m3_2 W=15 L=15 MF=4 spiceprefix=X}
+C {sky130_fd_pr/cap_mim_m3_2.sym} 740 -160 0 0 {name=C1 model=cap_mim_m3_2 W=15 L=15 MF=4 spiceprefix=X}
