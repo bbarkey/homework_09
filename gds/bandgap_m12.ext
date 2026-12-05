@@ -1,0 +1,43 @@
+timestamp 1792536062
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use sky130_fd_pr__pfet_g5v0d10v5_DQLY7V sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0 1 0 -80 0 1 365
+port "S" 2 -92 -244 -92 -244 m1
+port "G" 1 -442 864 -442 864 m1
+port "D" 0 -76 966 -76 966 m1
+port "B" 3 -618 364 -618 364 li
+node "S" 1 50.1671 -92 -244 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2756 264 0 0 0 0 0 0 0 0 0 0
+node "G" 0 81.0906 -442 864 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 8280 396 0 0 0 0 0 0 0 0 0 0
+node "D" 0 47.8233 -76 966 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2744 252 0 0 0 0 0 0 0 0 0 0
+node "li_n446_n119#" 247 311.308 -446 -119 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 27816 1540 0 0 0 0 0 0 0 0 0 0 0 0
+node "B" 70 89.8642 -618 364 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5632 416 0 0 0 0 0 0 0 0 0 0 0 0
+node "li_n444_812#" 247 311.308 -444 812 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 27816 1540 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "D" "li_n446_n119#" 0.0554379
+cap "li_n444_812#" "li_n446_n119#" 10.1059
+cap "S" "D" 1.6509
+cap "li_n444_812#" "G" 18.3007
+cap "li_n446_n119#" "G" 0.0579039
+cap "li_n444_812#" "S" 0.0596251
+cap "S" "li_n446_n119#" 4.1637
+cap "li_n444_812#" "D" 4.05499
+cap "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/S1" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/D0" -1.82117
+cap "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/B" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/D0" -39.1577
+cap "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/D0" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/G0" 82.5326
+cap "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/S1" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/B" -39.16
+cap "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/S1" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/G0" 83.0245
+cap "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/B" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/G0" 22.3038
+merge "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/VSUBS" "VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/G4" "G" -702.592 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -33970 -2678 -8280 -396 0 0 0 0 0 0 0 0 0 0
+merge "G" "li_n446_n119#"
+merge "li_n446_n119#" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/G3"
+merge "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/G3" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/G2"
+merge "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/G2" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/G1"
+merge "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/G1" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/G0"
+merge "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/G0" "li_n444_812#"
+merge "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/D0" "S" -50.1671 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2756 -264 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/B" "B" -69.6012 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5632 -416 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/S1" "D" -47.8233 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2744 -252 0 0 0 0 0 0 0 0 0 0

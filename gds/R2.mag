@@ -1,9 +1,9 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1796502445
-use sky130_fd_pr__res_high_po_0p35_RLBEY9  sky130_fd_pr__res_high_po_0p35_RLBEY9_0
-timestamp 1796502445
-transform 1 0 475 0 1 2006
-box -201 -1444 201 1444
+timestamp 1796506481
+use sky130_fd_pr__res_high_po_0p35_QC752G  sky130_fd_pr__res_high_po_0p35_QC752G_0
+timestamp 1796506481
+transform 1 0 1115 0 1 4762
+box -284 -799 284 799
 << end >>

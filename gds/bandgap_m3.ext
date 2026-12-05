@@ -1,0 +1,47 @@
+timestamp 1792536009
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use sky130_fd_pr__nfet_g5v0d10v5_SNXN39 sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0 1 0 781 0 1 593
+port "D" 0 788 2 788 2 m1
+port "G" 1 1344 1078 1344 1078 m1
+port "S" 2 782 1188 782 1188 m1
+port "B" 3 1562 602 1562 602 li
+node "D" 1 76.0029 788 2 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5440 404 0 0 0 0 0 0 0 0 0 0
+node "G" 0 111.318 1344 1078 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 14800 548 0 0 0 0 0 0 0 0 0 0
+node "S" 1 87.8841 782 1188 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5712 464 0 0 0 0 0 0 0 0 0 0
+node "li_164_115#" 394 515.544 164 115 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 49280 2544 0 0 0 0 0 0 0 0 0 0 0 0
+node "B" 89 102.636 1562 602 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6240 476 0 0 0 0 0 0 0 0 0 0 0 0
+node "li_164_1032#" 394 515.544 164 1032 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 49280 2544 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "li_164_1032#" "G" 35.6417
+cap "li_164_115#" "li_164_1032#" 17.3569
+cap "li_164_115#" "S" 0.124995
+cap "D" "li_164_1032#" 0.104363
+cap "D" "S" 3.10116
+cap "li_164_115#" "G" 0.124176
+cap "li_164_1032#" "S" 8.87818
+cap "li_164_115#" "D" 7.75048
+cap "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n416_n400#" "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n674_n400#" -3.51025
+cap "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_416_n488#" "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n674_n400#" 83.5965
+cap "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n810_n622#" "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n674_n400#" -24.6027
+cap "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_416_n488#" "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n416_n400#" 81.5902
+cap "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n810_n622#" "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n416_n400#" -24.5669
+cap "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n810_n622#" "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_416_n488#" 49.2226
+cap "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n674_n400#" "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n810_n622#" -0.01655
+cap "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n810_n622#" "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n416_n400#" -0.0051819
+cap "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_416_n488#" "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n416_n400#" 1.512
+cap "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n810_n622#" "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_416_n488#" -0.423802
+merge "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n810_n622#" "VSUBS" -117.561 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6240 -476 0 0 0 0 0 0 0 0 0 0 0 0
+merge "VSUBS" "B"
+merge "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_416_n488#" "G" -1111.22 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -67605 -4678 -14800 -548 0 0 0 0 0 0 0 0 0 0
+merge "G" "li_164_115#"
+merge "li_164_115#" "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_158_n488#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_158_n488#" "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n100_n488#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n100_n488#" "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n358_n488#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n358_n488#" "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n616_n488#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n616_n488#" "li_164_1032#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n674_n400#" "S" -103.286 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5712 -464 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_n416_n400#" "D" -91.3753 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5440 -404 0 0 0 0 0 0 0 0 0 0

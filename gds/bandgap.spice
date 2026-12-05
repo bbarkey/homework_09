@@ -1,0 +1,80 @@
+* NGSPICE file created from bandgap.ext - technology: sky130A
+
+X0 bandgap_m7_0/li_2206_1780# Vg12 bandgap_m7_0/li_79_2096# GND sky130_fd_pr__nfet_g5v0d10v5 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=10
+X1 bandgap_m7_0/li_2203_508# Vg12 bandgap_m7_0/li_79_826# GND sky130_fd_pr__nfet_g5v0d10v5 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=10
+X2 bandgap_m7_0/li_2203_508# Vg12 bandgap_m7_0/li_79_190# GND sky130_fd_pr__nfet_g5v0d10v5 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=10
+X3 Vg12 Vg12 bandgap_m7_0/li_76_2734# GND sky130_fd_pr__nfet_g5v0d10v5 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=10
+X4 bandgap_m7_0/li_2206_1780# Vg12 bandgap_m7_0/li_79_1462# GND sky130_fd_pr__nfet_g5v0d10v5 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=10
+X5 bandgap_m7_0/li_2206_1144# Vg12 bandgap_m7_0/li_79_826# GND sky130_fd_pr__nfet_g5v0d10v5 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=10
+X6 bandgap_m7_0/li_2204_2416# Vg12 bandgap_m7_0/li_76_2734# GND sky130_fd_pr__nfet_g5v0d10v5 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=10
+X7 bandgap_m7_0/li_2206_1144# Vg12 bandgap_m7_0/li_79_1462# GND sky130_fd_pr__nfet_g5v0d10v5 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=10
+X8 bandgap_m7_0/li_2204_2416# Vg12 bandgap_m7_0/li_79_2096# GND sky130_fd_pr__nfet_g5v0d10v5 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=10
+X9 GND Vg12 bandgap_m7_0/li_79_190# GND sky130_fd_pr__nfet_g5v0d10v5 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=10
+X10 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X11 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X12 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X13 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X14 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X15 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X16 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X17 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X18 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X19 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X20 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X21 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X22 GND GND Vg2 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X23 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X24 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X25 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X26 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X27 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X28 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X29 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X30 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X31 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X32 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X33 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X34 GND GND Ve1 sky130_fd_pr__pnp_05v5_W3p40L3p40
+X35 Ve1 Vg1 GND sky130_fd_pr__res_high_po_0p35 l=3
+X36 Vg3 Vg3 GND GND sky130_fd_pr__nfet_g5v0d10v5 ad=1.16 pd=8.58 as=0.58 ps=4.29 w=4 l=1
+X37 GND Vg3 Vg3 GND sky130_fd_pr__nfet_g5v0d10v5 ad=0.58 pd=4.29 as=0.58 ps=4.29 w=4 l=1
+X38 Vg3 Vg3 GND GND sky130_fd_pr__nfet_g5v0d10v5 ad=0.58 pd=4.29 as=0.58 ps=4.29 w=4 l=1
+X39 Vg3 Vg3 GND GND sky130_fd_pr__nfet_g5v0d10v5 ad=0.58 pd=4.29 as=1.16 ps=8.58 w=4 l=1
+X40 GND Vg3 Vg3 GND sky130_fd_pr__nfet_g5v0d10v5 ad=0.58 pd=4.29 as=0.58 ps=4.29 w=4 l=1
+X41 Vg10 Vg3 GND GND sky130_fd_pr__nfet_g5v0d10v5 ad=3.48 pd=25.74 as=10.585 ps=78.8 w=4 l=1
+X42 GND Vg3 Vg10 GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=4 l=1
+X43 Vg10 Vg3 GND GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=4 l=1
+X44 Vg10 Vg3 GND GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=4 l=1
+X45 GND Vg3 Vg10 GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=4 l=1
+X46 bandgap_m3_3/S Vg10 GND GND sky130_fd_pr__nfet_g5v0d10v5 ad=6.96 pd=51.48 as=0 ps=0 w=4 l=1
+X47 GND Vg10 bandgap_m3_3/S GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=4 l=1
+X48 bandgap_m3_3/S Vg10 GND GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=4 l=1
+X49 bandgap_m3_3/S Vg10 GND GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=4 l=1
+X50 GND Vg10 bandgap_m3_3/S GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=4 l=1
+X51 bandgap_m1_1/S Vg1 Vg10 bandgap_m1_1/S sky130_fd_pr__pfet_g5v0d10v5 ad=1.16 pd=8.58 as=0.58 ps=4.29 w=4 l=1
+X52 Vg10 Vg1 bandgap_m1_1/S bandgap_m1_1/S sky130_fd_pr__pfet_g5v0d10v5 ad=0.58 pd=4.29 as=0.58 ps=4.29 w=4 l=1
+X53 bandgap_m1_1/S Vg1 Vg10 bandgap_m1_1/S sky130_fd_pr__pfet_g5v0d10v5 ad=0.58 pd=4.29 as=0.58 ps=4.29 w=4 l=1
+X54 bandgap_m1_1/S Vg1 Vg10 bandgap_m1_1/S sky130_fd_pr__pfet_g5v0d10v5 ad=0.58 pd=4.29 as=1.16 ps=8.58 w=4 l=1
+X55 Vg10 Vg1 bandgap_m1_1/S bandgap_m1_1/S sky130_fd_pr__pfet_g5v0d10v5 ad=0.58 pd=4.29 as=0.58 ps=4.29 w=4 l=1
+X56 Vg12 Vref bandgap_m3_3/S GND sky130_fd_pr__nfet_g5v0d10v5 ad=3.625 pd=27.32 as=0 ps=0 w=4 l=1
+X57 bandgap_m3_3/S Vref Vg12 GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=4 l=1
+X58 Vg12 Vref bandgap_m3_3/S GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=4 l=1
+X59 Vg12 Vref bandgap_m3_3/S GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=4 l=1
+X60 bandgap_m3_3/S Vref Vg12 GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=4 l=1
+X61 bandgap_m1_1/S Vg2 Vg3 bandgap_m1_1/S sky130_fd_pr__pfet_g5v0d10v5 ad=7.25 pd=54.06 as=3.48 ps=25.74 w=4 l=1
+X62 Vg3 Vg2 bandgap_m1_1/S bandgap_m1_1/S sky130_fd_pr__pfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=4 l=1
+X63 bandgap_m1_1/S Vg2 Vg3 bandgap_m1_1/S sky130_fd_pr__pfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=4 l=1
+X64 bandgap_m1_1/S Vg2 Vg3 bandgap_m1_1/S sky130_fd_pr__pfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=4 l=1
+X65 Vg3 Vg2 bandgap_m1_1/S bandgap_m1_1/S sky130_fd_pr__pfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=4 l=1
+X66 Vs5 GND GND sky130_fd_pr__res_high_po_0p35 l=47.02
+X67 Vs5 Vref Vg5 GND sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.58 as=1.45 ps=10.58 w=5 l=1
+X68 Vdd Vg5 bandgap_m1_1/S Vdd sky130_fd_pr__pfet_g5v0d10v5 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=1
+X69 Vdd Vg5 Vg12 Vdd sky130_fd_pr__pfet_g5v0d10v5 ad=4.35 pd=33.48 as=0.29 ps=2.58 w=1 l=1
+X70 Vref Vg12 Vdd Vdd sky130_fd_pr__pfet_g5v0d10v5 ad=0.58 pd=4.29 as=1.16 ps=8.58 w=4 l=0.5
+X71 Vref Vg12 Vdd Vdd sky130_fd_pr__pfet_g5v0d10v5 ad=1.16 pd=8.58 as=0.58 ps=4.29 w=4 l=0.5
+X72 Vref Vg12 Vdd Vdd sky130_fd_pr__pfet_g5v0d10v5 ad=0.58 pd=4.29 as=0.58 ps=4.29 w=4 l=0.5
+X73 Vdd Vg12 Vref Vdd sky130_fd_pr__pfet_g5v0d10v5 ad=0.58 pd=4.29 as=0.58 ps=4.29 w=4 l=0.5
+X74 Vdd Vg12 Vref Vdd sky130_fd_pr__pfet_g5v0d10v5 ad=0.58 pd=4.29 as=0.58 ps=4.29 w=4 l=0.5
+X75 Vref Vg1 GND sky130_fd_pr__res_high_po_0p35 l=21.3
+X76 Vdd Vg5 Vg5 Vdd sky130_fd_pr__pfet_g5v0d10v5 ad=0 pd=0 as=0.29 ps=2.58 w=1 l=1
+X77 Vref Vg2 GND sky130_fd_pr__res_high_po_0p35 l=21.3

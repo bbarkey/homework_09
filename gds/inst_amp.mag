@@ -1,12 +1,42 @@
 magic
 tech sky130A
-timestamp 1796505546
+magscale 1 2
+timestamp 1796510695
+<< error_s >>
+rect 11122 -3180 12634 -3076
+<< locali >>
+rect 12814 -134 17408 10
+<< metal1 >>
+rect 13134 288 13532 512
+rect 5558 -4 5661 148
+rect 14314 -4 14402 310
+rect 5548 -126 14402 -4
+use bandgap  bandgap_0
+timestamp 1792624888
+transform 1 0 7006 0 -1 -3806
+box -6766 -1610 12890 5288
 use opamp  opamp_0
-timestamp 1796503684
-transform 1 0 282 0 1 6349
-box -284 -6347 7201 -2422
+timestamp 1796510695
+transform 1 0 564 0 1 12698
+box -568 -12694 14402 -4844
 use opamp  opamp_1
-timestamp 1796503684
-transform 1 0 7899 0 1 6350
-box -284 -6347 7201 -2422
+timestamp 1796510695
+transform -1 0 29632 0 1 12699
+box -568 -12694 14402 -4844
+use R1  R1
+timestamp 1796501537
+transform 1 0 15162 0 1 -510
+box 388 524 1620 2164
+use R2  R2
+timestamp 1796506481
+transform 1 0 13814 0 1 -3953
+box 831 3963 1399 5561
+use R4  R4
+timestamp 1796506606
+transform 0 1 14057 -1 0 1617
+box -589 1221 -21 2809
+use R1  R5
+timestamp 1796501537
+transform 1 0 12930 0 1 -512
+box 388 524 1620 2164
 << end >>

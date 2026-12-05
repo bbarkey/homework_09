@@ -1,7 +1,9 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1796502445
+timestamp 1796506380
+<< error_p >>
+rect 75 -1318 179 1318
 << pwell >>
 rect -201 -1444 201 1444
 << psubdiff >>
@@ -46,11 +48,11 @@ rect 19 -1260 25 -863
 rect -25 -1272 25 -1260
 << labels >>
 rlabel psubdiffcont 0 -1391 0 -1391 0 B
-port 1 nsew
+port 4 nsew
 rlabel xpolycontact 0 1243 0 1243 0 R1
-port 2 nsew
+port 5 nsew
 rlabel xpolycontact 0 -1243 0 -1243 0 R2
-port 3 nsew
+port 6 nsew
 << properties >>
 string FIXED_BBOX -148 -1391 148 1391
 string gencell sky130_fd_pr__res_high_po_0p35

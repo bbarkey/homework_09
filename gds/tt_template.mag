@@ -1,7 +1,9 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1795026847
+timestamp 1796509362
+<< error_s >>
+rect 8162 19361 8266 20873
 << metal3 >>
 rect 3166 45090 3282 45108
 rect 3166 45022 3184 45090
@@ -659,6 +661,10 @@ rect 15642 0 15822 200
 rect 19506 0 19686 200
 rect 23370 0 23550 200
 rect 27234 0 27414 200
+use inst_amp  inst_amp_0
+timestamp 1796509362
+transform 0 1 9564 -1 0 31972
+box -4 -7316 30200 13770
 << labels >>
 flabel metal4 s 25638 44952 25698 45152 0 FreeSans 480 90 0 0 clk
 port 0 nsew signal input

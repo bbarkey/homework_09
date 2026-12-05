@@ -1,0 +1,47 @@
+timestamp 1792535922
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use sky130_fd_pr__pfet_g5v0d10v5_P62BBU sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0 1 0 779 0 1 608
+port "S" 2 778 4 778 4 m1
+port "G" 1 1334 1106 1334 1106 m1
+port "D" 0 766 1210 766 1210 m1
+port "B" 3 1558 598 1558 598 li
+node "S" 2 148.048 778 4 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 10080 776 0 0 0 0 0 0 0 0 0 0
+node "G" 0 117.336 1334 1106 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 17544 580 0 0 0 0 0 0 0 0 0 0
+node "D" 1 101.063 766 1210 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7260 544 0 0 0 0 0 0 0 0 0 0
+node "li_162_122#" 329 528.893 162 122 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 59232 2564 0 0 0 0 0 0 0 0 0 0 0 0
+node "B" 91 97.9746 1558 598 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5600 456 0 0 0 0 0 0 0 0 0 0 0 0
+node "li_162_1050#" 329 528.893 162 1050 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 59232 2564 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "li_162_1050#" "li_162_122#" 17.3276
+cap "li_162_1050#" "G" 43.2112
+cap "li_162_122#" "S" 16.9778
+cap "li_162_1050#" "D" 12.3837
+cap "D" "S" 4.34967
+cap "G" "li_162_122#" 0.15059
+cap "li_162_1050#" "S" 0.256321
+cap "D" "li_162_122#" 0.174271
+cap "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_n674_n400#" "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_n416_n400#" -4.76232
+cap "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_416_n497#" "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_n416_n400#" 78.1792
+cap "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/w_n874_n697#" "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_n674_n400#" -41.7532
+cap "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/w_n874_n697#" "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_416_n497#" -169.414
+cap "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_n674_n400#" "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_416_n497#" 89.5507
+cap "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/w_n874_n697#" "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_n416_n400#" -40.2482
+cap "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/w_n874_n697#" "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_416_n497#" -12.0797
+cap "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/w_n874_n697#" "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_n674_n400#" -0.0370869
+cap "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_416_n497#" "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_n416_n400#" 2.99937
+cap "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/w_n874_n697#" "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_n416_n400#" -0.910157
+merge "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/VSUBS" "VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/w_n874_n697#" "B" -70.1474 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5600 -456 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_416_n497#" "G" -1173.06 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -69472 -4712 -17544 -580 0 0 0 0 0 0 0 0 0 0
+merge "G" "li_162_122#"
+merge "li_162_122#" "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_158_n497#"
+merge "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_158_n497#" "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_n100_n497#"
+merge "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_n100_n497#" "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_n358_n497#"
+merge "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_n358_n497#" "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_n616_n497#"
+merge "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_n616_n497#" "li_162_1050#"
+merge "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_n416_n400#" "S" -148.048 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -10080 -776 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__pfet_g5v0d10v5_P62BBU_0/a_n674_n400#" "D" -101.063 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7260 -544 0 0 0 0 0 0 0 0 0 0
