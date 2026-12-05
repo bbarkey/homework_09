@@ -1,0 +1,20 @@
+timestamp 1796502445
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+parameters sky130_fd_pr__res_high_po_5p73 l=l+32
+parameters sky130_fd_pr__res_high_po_2p85 l=l+32
+parameters sky130_fd_pr__res_high_po_1p41 l=l+32
+parameters sky130_fd_pr__res_high_po_0p69 l=l+32
+parameters sky130_fd_pr__res_high_po_0p35 l=l+32
+parameters sky130_fd_pr__res_high_po l=l+32 w=w
+port "R2" 3 0 -1243 0 -1243 xpc
+port "R1" 2 0 1243 0 1243 xpc
+port "B" 1 0 -1391 0 -1391 psc
+node "R2" 188 453.482 0 -1243 xpc 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 60480 2008 21050 942 0 0 0 0 0 0 0 0 0 0
+node "a_n35_n846#" 7730 0 -35 -846 ppres 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 118440 3524 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "R1" 188 453.482 0 1243 xpc 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 60480 2008 21050 942 0 0 0 0 0 0 0 0 0 0
+substrate "B" 37565 0 0 -1391 psc 0 0 0 0 0 0 0 0 0 0 209304 12312 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 209304 12312 0 0 0 0 0 0 0 0 0 0 0 0
+device rsubckt sky130_fd_pr__res_high_po_0p35 -35 -846 -34 -845 l=1692 "B" "a_n35_n846#" 0 0 "R1" 70 30240,1004 "R2" 70 30240,1004

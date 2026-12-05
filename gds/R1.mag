@@ -1,0 +1,8 @@
+magic
+tech sky130A
+timestamp 1796501537
+use sky130_fd_pr__res_high_po_0p35_24CX7F  sky130_fd_pr__res_high_po_0p35_24CX7F_0
+timestamp 1796501537
+transform 1 0 502 0 1 672
+box -308 -410 308 410
+<< end >>

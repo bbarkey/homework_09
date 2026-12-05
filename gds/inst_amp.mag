@@ -1,0 +1,12 @@
+magic
+tech sky130A
+timestamp 1796505546
+use opamp  opamp_0
+timestamp 1796503684
+transform 1 0 282 0 1 6349
+box -284 -6347 7201 -2422
+use opamp  opamp_1
+timestamp 1796503684
+transform 1 0 7899 0 1 6350
+box -284 -6347 7201 -2422
+<< end >>

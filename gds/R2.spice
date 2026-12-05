@@ -1,0 +1,11 @@
+* NGSPICE file created from R2.ext - technology: sky130A
+
+.subckt sky130_fd_pr__res_high_po_0p35_RLBEY9 B R1 R2
+X0 R1 R2 B sky130_fd_pr__res_high_po_0p35 l=8.62
+.ends
+
+.subckt R2
+Xsky130_fd_pr__res_high_po_0p35_RLBEY9_0 VSUBS sky130_fd_pr__res_high_po_0p35_RLBEY9_0/R1
++ sky130_fd_pr__res_high_po_0p35_RLBEY9_0/R2 sky130_fd_pr__res_high_po_0p35_RLBEY9
+.ends
+

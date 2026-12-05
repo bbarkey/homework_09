@@ -1,0 +1,9 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1796502445
+use sky130_fd_pr__res_high_po_0p35_RLBEY9  sky130_fd_pr__res_high_po_0p35_RLBEY9_0
+timestamp 1796502445
+transform 1 0 475 0 1 2006
+box -201 -1444 201 1444
+<< end >>

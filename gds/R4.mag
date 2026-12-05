@@ -1,0 +1,9 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1796502506
+use sky130_fd_pr__res_high_po_0p35_QZ5V2X  sky130_fd_pr__res_high_po_0p35_QZ5V2X_0
+timestamp 1796502506
+transform 1 0 140 0 1 1387
+box -201 -1436 201 1436
+<< end >>
