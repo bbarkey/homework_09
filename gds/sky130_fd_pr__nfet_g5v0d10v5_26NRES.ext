@@ -1,0 +1,31 @@
+timestamp 1794802697
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+parameters sky130_fd_pr__nfet_g5v0d10v5 l=l w=w a1=as p1=ps a2=ad p2=pd
+parameters sky130_fd_pr__nfet_20v0 l=l w=w a1=as a2=ad p1=ps p2=pd
+parameters sky130_fd_pr__nfet_g5v0d16v0 l=l w=w a1=as p1=ps a2=ad p2=pd
+port "S2" 7 387 0 387 0 mvndc
+port "S1" 4 -129 0 -129 0 mvndc
+port "D2" 6 129 0 129 0 mvndc
+port "D0" 2 -387 0 -387 0 mvndc
+port "G2" 8 258 388 258 388 pc
+port "G1" 5 0 388 0 388 pc
+port "G0" 3 -258 388 -258 388 pc
+port "B" 1 0 -526 0 -526 mvpsc
+node "S2" 3401 495.856 387 0 mvndc 0 0 0 0 0 0 0 0 0 0 0 0 77256 2896 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 45832 2832 90476 4256 0 0 0 0 0 0 0 0 0 0
+equiv "S2" "S1"
+node "D2" 3401 496.684 129 0 mvndc 0 0 0 0 0 0 0 0 0 0 0 0 77256 2896 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 45832 2832 90492 4256 0 0 0 0 0 0 0 0 0 0
+equiv "D2" "D0"
+node "G2" 1328 1075.97 258 388 pc 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 505200 6252 0 0 290744 6878 0 0 0 0 0 0 0 0 0 0 0 0
+equiv "G2" "G1"
+equiv "G2" "G0"
+substrate "B" 14987 0 0 -526 mvpsc 0 0 0 0 0 0 0 0 0 0 0 0 0 0 243368 8392 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 142664 8392 0 0 0 0 0 0 0 0 0 0 0 0
+cap "D2" "G2" 977.515
+cap "S2" "G2" 966.876
+cap "S2" "D2" 197.72
+device msubckt sky130_fd_pr__nfet_g5v0d10v5 158 -333 159 -332 l=200 w=666 "B" "G2" 400 0 "D2" 666 19314,724 "S2" 666 38628,1448
+device msubckt sky130_fd_pr__nfet_g5v0d10v5 -100 -333 -99 -332 l=200 w=666 "B" "G2" 400 0 "S2" 666 19314,724 "D2" 666 19314,724
+device msubckt sky130_fd_pr__nfet_g5v0d10v5 -358 -333 -357 -332 l=200 w=666 "B" "G2" 400 0 "D2" 666 38628,1448 "S2" 666 19314,724

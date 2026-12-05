@@ -1,0 +1,26 @@
+timestamp 1794686758
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0 0 1 693 -1 0 665
+port "B" 3 290 -2 290 -2 li
+port "S" 2 896 132 896 132 li
+port "G" 1 92 1234 92 1234 v0
+node "B" 68 459.839 290 -2 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 149856 2120 0 0 0 0 0 0 0 0 0 0 0 0
+equiv "B" "S"
+node "li_122_344#" 21 1391.31 122 344 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 812240 3708 0 0 0 0 0 0 0 0 0 0 0 0
+node "G" 17 158.645 92 1234 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 12222 446 6144 320 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "li_122_344#" "G" 4.68398
+cap "li_122_344#" "B" 51.6955
+cap "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/G" "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/B" -34.9983
+cap "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/B" "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" -18.2507
+cap "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/G" "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" -8.23028
+cap "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/G" "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/B" 0.0480474
+merge "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/B" "VSUBS" -504.566 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -58872 -3700 0 0 0 0 0 0 0 0 0 0 0 0
+merge "VSUBS" "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/S"
+merge "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/S" "B"
+merge "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/G" "li_122_344#" -1574.81 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -48191 -3074 0 0 0 0 0 0 0 0 0 0 0 0
+merge "li_122_344#" "G"
