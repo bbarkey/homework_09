@@ -16,21 +16,21 @@ node "G" 77 391.253 -230 482 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
 node "B" 42 267.972 132 748 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 86184 1388 0 0 0 0 0 0 0 0 0 0 0 0
 equiv "B" "S"
 substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-cap "G" "D" 14.4276
-cap "G" "m1_n98_74#" 103.725
-cap "G" "B" 80.75
-cap "m1_n98_74#" "D" 28.5208
 cap "B" "m1_n98_74#" 13.9287
-cap "c_m6_0/D" "c_m6_0/B" 4.35521
-cap "c_m6_0/D" "sky130_fd_pr__pfet_g5v0d10v5_MC3PNY_0/a_n100_n397#" 1.04926
-cap "c_m6_0/S" "c_m6_0/B" 149.165
-cap "c_m6_0/S" "c_m6_0/G" 0.011646
-cap "c_m6_0/S" "sky130_fd_pr__pfet_g5v0d10v5_MC3PNY_0/a_n100_n397#" -30.7634
-cap "c_m6_0/G" "c_m6_0/B" 4.26536
+cap "D" "m1_n98_74#" 28.5208
+cap "B" "G" 80.75
+cap "D" "G" 14.4276
+cap "G" "m1_n98_74#" 103.725
 cap "sky130_fd_pr__pfet_g5v0d10v5_MC3PNY_0/a_n100_n397#" "c_m6_0/B" 11.6318
+cap "c_m6_0/D" "sky130_fd_pr__pfet_g5v0d10v5_MC3PNY_0/a_n100_n397#" 1.04926
+cap "c_m6_0/G" "c_m6_0/B" 4.26536
+cap "sky130_fd_pr__pfet_g5v0d10v5_MC3PNY_0/a_n100_n397#" "c_m6_0/S" -30.7634
+cap "c_m6_0/S" "c_m6_0/G" 0.011646
+cap "c_m6_0/D" "c_m6_0/B" 4.35521
 cap "sky130_fd_pr__pfet_g5v0d10v5_MC3PNY_0/a_n100_n397#" "c_m6_0/G" 4.25833
-cap "sky130_fd_pr__pfet_g5v0d10v5_MC3PNY_0/a_n100_n397#" "c_m6_0/B" -13.6873
+cap "c_m6_0/S" "c_m6_0/B" 149.165
 cap "c_m6_0/S" "c_m6_0/B" -18.2846
+cap "sky130_fd_pr__pfet_g5v0d10v5_MC3PNY_0/a_n100_n397#" "c_m6_0/B" -13.6873
 merge "c_m6_0/VSUBS" "sky130_fd_pr__pfet_g5v0d10v5_MC3PNY_0/VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 merge "sky130_fd_pr__pfet_g5v0d10v5_MC3PNY_0/VSUBS" "VSUBS"
 merge "c_m6_0/S" "sky130_fd_pr__pfet_g5v0d10v5_MC3PNY_0/a_100_n300#" -642.987 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2752 -236 -39672 -2240 0 0 0 0 0 0 0 0 0 0

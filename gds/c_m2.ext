@@ -13,11 +13,11 @@ equiv "B" "S"
 node "li_122_344#" 21 1391.31 122 344 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 812240 3708 0 0 0 0 0 0 0 0 0 0 0 0
 node "G" 17 158.645 92 1234 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 12222 446 6144 320 0 0 0 0 0 0 0 0 0 0
 substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-cap "li_122_344#" "G" 4.68398
 cap "li_122_344#" "B" 51.6955
+cap "li_122_344#" "G" 4.68398
+cap "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/B" -18.2507
+cap "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/G" -8.23028
 cap "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/G" "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/B" -34.9983
-cap "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/B" "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" -18.2507
-cap "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/G" "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" -8.23028
 cap "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/G" "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/B" 0.0480474
 merge "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/B" "VSUBS" -504.566 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -58872 -3700 0 0 0 0 0 0 0 0 0 0 0 0
 merge "VSUBS" "sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/S"
