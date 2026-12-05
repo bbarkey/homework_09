@@ -14,13 +14,13 @@ node "G" 33 173.273 426 266 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 node "B" 41 45.0976 10 268 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3740 288 0 0 0 0 0 0 0 0 0 0 0 0
 node "S" 15 123.279 282 406 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 24236 624 0 0 0 0 0 0 0 0 0 0 0 0
 substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-cap "B" "G" 10.3125
-cap "D" "G" 18.9317
 cap "S" "D" 4.04123
+cap "B" "G" 10.3125
 cap "S" "G" 23.2688
-cap "sky130_fd_pr__pfet_g5v0d10v5_UVT5AQ_0/a_n158_n80#" "sky130_fd_pr__pfet_g5v0d10v5_UVT5AQ_0/a_n100_n177#" -24.6707
-cap "sky130_fd_pr__pfet_g5v0d10v5_UVT5AQ_0/a_100_n80#" "sky130_fd_pr__pfet_g5v0d10v5_UVT5AQ_0/a_n100_n177#" 0.93654
-cap "sky130_fd_pr__pfet_g5v0d10v5_UVT5AQ_0/a_100_n80#" "sky130_fd_pr__pfet_g5v0d10v5_UVT5AQ_0/a_n158_n80#" -23.1493
+cap "D" "G" 18.9317
+cap "sky130_fd_pr__pfet_g5v0d10v5_UVT5AQ_0/a_n100_n177#" "sky130_fd_pr__pfet_g5v0d10v5_UVT5AQ_0/a_100_n80#" 0.93654
+cap "sky130_fd_pr__pfet_g5v0d10v5_UVT5AQ_0/a_n100_n177#" "sky130_fd_pr__pfet_g5v0d10v5_UVT5AQ_0/a_n158_n80#" -24.6707
+cap "sky130_fd_pr__pfet_g5v0d10v5_UVT5AQ_0/a_n158_n80#" "sky130_fd_pr__pfet_g5v0d10v5_UVT5AQ_0/a_100_n80#" -23.1493
 merge "sky130_fd_pr__pfet_g5v0d10v5_UVT5AQ_0/VSUBS" "VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 merge "sky130_fd_pr__pfet_g5v0d10v5_UVT5AQ_0/a_n100_n177#" "G" -180.026 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7936 -624 0 0 0 0 0 0 0 0 0 0 0 0
 merge "sky130_fd_pr__pfet_g5v0d10v5_UVT5AQ_0/a_n158_n80#" "sky130_fd_pr__pfet_g5v0d10v5_UVT5AQ_0/w_n358_n377#" -178.965 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -13266 -1002 0 0 0 0 0 0 0 0 0 0 0 0

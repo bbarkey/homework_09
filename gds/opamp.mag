@@ -1,7 +1,7 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1796432931
+timestamp 1796439346
 << nwell >>
 rect 7008 -5985 7490 -5404
 rect 10196 -5884 11568 -5819
@@ -807,15 +807,15 @@ transform -1 0 1140 0 -1 -8640
 box -69 -89 625 527
 << labels >>
 flabel metal1 -406 -9734 -406 -9734 0 FreeSans 800 0 0 0 Vref
-port 7 nsew
-flabel metal1 4516 -9312 4516 -9312 0 FreeSans 800 0 0 0 Vn
-port 6 nsew
-flabel metal1 4288 -9324 4288 -9324 0 FreeSans 800 0 0 0 Vp
-port 5 nsew
-flabel locali -188 -5394 -188 -5394 0 FreeSans 1600 0 0 0 VDD
 port 3 nsew
-flabel metal1 12634 -4894 12634 -4894 0 FreeSans 1600 0 0 0 Vout
-port 2 nsew
-flabel locali -164 -12526 -164 -12526 0 FreeSans 1600 0 0 0 GND
+flabel metal1 4516 -9312 4516 -9312 0 FreeSans 800 0 0 0 Vn
 port 1 nsew
+flabel metal1 4288 -9324 4288 -9324 0 FreeSans 800 0 0 0 Vp
+port 2 nsew
+flabel locali -188 -5394 -188 -5394 0 FreeSans 1600 0 0 0 VDD
+port 4 nsew
+flabel metal1 12634 -4894 12634 -4894 0 FreeSans 1600 0 0 0 Vout
+port 6 nsew
+flabel locali -164 -12526 -164 -12526 0 FreeSans 1600 0 0 0 GND
+port 5 nsew
 << end >>
