@@ -1,4 +1,4 @@
-timestamp 1792536062
+timestamp 1796515584
 version 8.3
 tech sky130A
 style ngspice()
@@ -16,20 +16,20 @@ node "li_n446_n119#" 247 311.308 -446 -119 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
 node "B" 70 89.8642 -618 364 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5632 416 0 0 0 0 0 0 0 0 0 0 0 0
 node "li_n444_812#" 247 311.308 -444 812 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 27816 1540 0 0 0 0 0 0 0 0 0 0 0 0
 substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-cap "D" "li_n446_n119#" 0.0554379
-cap "li_n444_812#" "li_n446_n119#" 10.1059
 cap "S" "D" 1.6509
-cap "li_n444_812#" "G" 18.3007
-cap "li_n446_n119#" "G" 0.0579039
 cap "li_n444_812#" "S" 0.0596251
+cap "D" "li_n446_n119#" 0.0554379
+cap "li_n444_812#" "G" 18.3007
+cap "li_n444_812#" "li_n446_n119#" 10.1059
 cap "S" "li_n446_n119#" 4.1637
 cap "li_n444_812#" "D" 4.05499
-cap "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/S1" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/D0" -1.82117
-cap "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/B" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/D0" -39.1577
+cap "G" "li_n446_n119#" 0.0579039
 cap "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/D0" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/G0" 82.5326
-cap "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/S1" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/B" -39.16
-cap "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/S1" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/G0" 83.0245
 cap "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/B" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/G0" 22.3038
+cap "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/D0" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/B" -39.1577
+cap "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/G0" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/S1" 83.0245
+cap "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/D0" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/S1" -1.82117
+cap "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/B" "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/S1" -39.16
 merge "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/VSUBS" "VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 merge "sky130_fd_pr__pfet_g5v0d10v5_DQLY7V_0/G4" "G" -702.592 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -33970 -2678 -8280 -396 0 0 0 0 0 0 0 0 0 0
 merge "G" "li_n446_n119#"

@@ -1,0 +1,980 @@
+timestamp 1796515584
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use bandgap bandgap_0 1 0 6988 0 -1 -1595
+use R1 R5 1 0 12930 0 1 -512
+use R4 R4 0 1 14057 -1 0 1617
+use R2 R2 1 0 13814 0 1 -3953
+use R1 R1 1 0 15162 0 1 -510
+use opamp opamp_1 -1 0 29632 0 1 12699
+use opamp opamp_0 1 0 564 0 1 12698
+port "Vn" 1 25988 90 25988 90 m1
+port "Vmid" 0 16584 418 16584 418 m1
+port "Vp" 2 4204 76 4204 76 m1
+port "Rgn" 8 15486 1016 15486 1016 m1
+port "Rgp" 7 14596 716 14596 716 m1
+port "Vout" 6 13188 466 13188 466 m1
+port "Vref" 3 12548 -344 12548 -344 m1
+port "GND" 5 13832 3508 13832 3508 li
+port "VDD" 4 -64 6834 -64 6834 li
+node "Vn" 0 71.945 25988 90 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9280 392 0 0 0 0 0 0 0 0 0 0
+node "Vmid" 1 146.87 16584 418 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 28512 996 0 0 0 0 0 0 0 0 0 0
+node "m1_5548_n126#" 10 2677.08 5548 -126 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1123476 18884 0 0 0 0 0 0 0 0 0 0
+node "Vp" 0 67.6703 4204 76 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 8736 380 0 0 0 0 0 0 0 0 0 0
+node "Rgn" 10 3992.27 15486 1016 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1563977 22894 0 0 0 0 0 0 0 0 0 0
+node "Rgp" 1 245.136 14596 716 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 101568 1816 0 0 0 0 0 0 0 0 0 0
+node "Vout" 0 213.792 13188 466 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 120964 1700 0 0 0 0 0 0 0 0 0 0
+node "m1_14976_412#" 5 685.899 14976 412 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 388885 8084 0 0 0 0 0 0 0 0 0 0
+node "Vref" 37 16992.9 12548 -344 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4130271 60220 1663960 22844 0 0 0 0 0 0 0 0
+node "li_221_n4143#" 522 1392.09 221 -4143 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 337519 7600 0 0 0 0 0 0 0 0 0 0 0 0
+node "GND" 345 22177.1 13832 3508 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15899944 42916 0 0 0 0 0 0 0 0 0 0 0 0
+node "li_13016_5014#" 26 11842.9 13016 5014 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 10346560 13644 0 0 0 0 0 0 0 0 0 0 0 0
+node "VDD" 534 9839.48 -64 6834 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4779180 28928 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "Rgp" "Vout" 6.25991
+cap "Vout" "m1_5548_n126#" 27.0847
+cap "m1_5548_n126#" "Rgn" 7.11573
+cap "Vp" "m1_5548_n126#" 1.8091
+cap "Vn" "Rgn" 1.87372
+cap "Vmid" "GND" 60.3211
+cap "m1_14976_412#" "Rgn" 156.21
+cap "Vmid" "Vref" 1.11965
+cap "li_221_n4143#" "Vref" 13.7013
+cap "GND" "Vref" 450.025
+cap "li_13016_5014#" "GND" 228.181
+cap "VDD" "li_221_n4143#" 218.828
+cap "Vmid" "Rgn" 17.0221
+cap "Rgp" "GND" 360.173
+cap "GND" "m1_5548_n126#" 1927.81
+cap "Rgp" "Vref" 4.03438
+cap "m1_5548_n126#" "Vref" 1687.25
+cap "m1_14976_412#" "GND" 2424.3
+cap "Vn" "Vref" 4.87535
+cap "m1_14976_412#" "Vref" 2.63485
+cap "Vout" "GND" 506.607
+cap "VDD" "Vref" 568.213
+cap "Rgp" "m1_5548_n126#" 11.2895
+cap "Vout" "Vref" 3.86538
+cap "GND" "Rgn" 1994.26
+cap "Vref" "Rgn" 1260.51
+cap "Vp" "Vref" 6.67704
+cap "m1_14976_412#" "Rgp" 28.6771
+cap "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/B" "bandgap_0/sky130_fd_pr__pfet_g5v0d10v5_CEYAGG_2/B" -2.0671
+cap "bandgap_0/sky130_fd_pr__pfet_g5v0d10v5_CEYAGG_2/B" "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/D" 0.107809
+cap "bandgap_0/sky130_fd_pr__pfet_g5v0d10v5_CEYAGG_2/B" "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/D" 2.80959
+cap "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/D" "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/B" 0.0140983
+cap "bandgap_0/Vref" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1,0]/Collector" -15.1372
+cap "bandgap_0/Vref" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,0]/Emitter" 0.670675
+cap "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/D" "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/B" 0.0476767
+cap "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/B" "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/S" 0.0476767
+cap "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/D" "bandgap_0/sky130_fd_pr__pfet_g5v0d10v5_CEYAGG_2/B" 0.208303
+cap "bandgap_0/sky130_fd_pr__pfet_g5v0d10v5_CEYAGG_2/B" "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/S" 0.208303
+cap "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/B" "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/G" 0.399258
+cap "bandgap_0/sky130_fd_pr__pfet_g5v0d10v5_CEYAGG_2/B" "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/G" 1.59434
+cap "bandgap_0/sky130_fd_pr__pfet_g5v0d10v5_CEYAGG_2/B" "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/B" -1.42109e-14
+cap "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/S" "bandgap_0/sky130_fd_pr__pfet_g5v0d10v5_CEYAGG_2/B" 0.814155
+cap "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/B" "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/S" 0.139459
+cap "bandgap_0/sky130_fd_pr__pfet_g5v0d10v5_CEYAGG_2/B" "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/D" 1.18025
+cap "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/B" "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/D" 0.227132
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/R1" "bandgap_0/Vref" 195.968
+cap "bandgap_0/Vref" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1,0]/Emitter" 19.8344
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/R1" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" -18.9336
+cap "bandgap_0/Vref" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" 442.649
+cap "bandgap_0/GND" "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/S" -0.00541624
+cap "Vref" "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/S" 0.356911
+cap "VDD" "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/S" 0.18885
+cap "bandgap_0/bandgap_m3_2/S" "bandgap_0/bandgap_m3_2/D" -0.414644
+cap "Vref" "bandgap_0/bandgap_m3_2/D" 1.09292
+cap "bandgap_0/bandgap_m3_2/G" "Vref" 6.38136
+cap "bandgap_0/bandgap_m3_2/G" "bandgap_0/bandgap_m3_2/S" -0.611036
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/R1" "Vref" 0.646175
+cap "bandgap_0/bandgap_m3_1/G" "Vref" 1.14074
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/R1" -0.116856
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" "bandgap_0/bandgap_m3_1/G" -0.182922
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/R1" "bandgap_0/Vref" 7.64254
+cap "bandgap_0/Vref" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_0/R1" 1.75685
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/R1" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" -0.785384
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/R1" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_0/R1" -0.0328475
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_0/R1" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" -0.746631
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/R1" "bandgap_0/Vref" 445.211
+cap "bandgap_0/Vref" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" 22.8421
+cap "bandgap_0/Vref" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" 467.057
+cap "bandgap_0/Vref" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_0/R1" 2.70226
+cap "opamp_0/m1_m2/c_m2_0/G" "Vref" 1.61955
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vref" 145.809
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "VDD" 6.7556
+cap "VDD" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 1.0729
+cap "VDD" "Vref" -6.91241
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "Vref" 22.0048
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/GND" 138.823
+cap "bandgap_0/GND" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 92.7537
+cap "bandgap_0/GND" "Vref" 1050.22
+cap "bandgap_0/GND" "VDD" 33.4227
+cap "Vref" "opamp_0/m3_m4/c_m2_0/G" 1.57584
+cap "Vref" "opamp_0/m1_m2/c_m2_0/G" 1.57584
+cap "Vref" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 142.321
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/GND" 175.575
+cap "Vref" "bandgap_0/sky130_fd_pr__res_high_po_0p35_GW97JQ_0/R2" 0.374628
+cap "Vref" "bandgap_0/GND" 1318.44
+cap "Vref" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 31.5886
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "bandgap_0/GND" 107.934
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1058_n527#" "Vref" 0.371247
+cap "Vref" "bandgap_0/GND" 1296.32
+cap "Vref" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 63.1727
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1058_n1163#" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 2.07407
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1000_657#" "opamp_0/m3_m4/c_m2_0/G" 0.449505
+cap "Vref" "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1058_n1163#" 1.61768
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1000_657#" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 18.3854
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1000_657#" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 21.3869
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1058_n527#" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 0.448977
+cap "bandgap_0/GND" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 69.324
+cap "bandgap_0/GND" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 41.2648
+cap "Vref" "opamp_0/m3_m4/c_m2_0/G" 1.61955
+cap "Vref" "opamp_0/m31_m32/c_m32_0/sky130_fd_pr__nfet_g5v0d10v5_RJ9VG4_0/a_n50_n188#" 3.56304
+cap "Vref" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 47.2195
+cap "Vref" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 20.8034
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1000_657#" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 8.48042
+cap "bandgap_0/GND" "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1000_657#" -15.5677
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1058_n1163#" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 1.9196
+cap "Vref" "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1000_657#" 51.8684
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1058_n527#" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 0.516494
+cap "bandgap_0/GND" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 86.6507
+cap "m1_5548_n126#" "opamp_0/Vp" -0.573001
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/GND" 144.533
+cap "opamp_0/b_m15_m16_0/c_m16_0/G" "Vref" 13.022
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vref" 144.857
+cap "Vref" "bandgap_0/GND" 1277.35
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1000_n615#" "opamp_0/Vp" 0.132335
+cap "opamp_0/m31_m32/c_m32_0/D" "Vref" 0.501149
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_1000_n845#" "opamp_0/c_cap_1_2_0/M4" 1.35478
+cap "Vref" "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1000_n297#" 0.000203959
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1000_n615#" "opamp_0/c_cap_1_2_0/M4" 50.6386
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_0/Vp" 0.0298909
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_1000_n845#" 1.27148
+cap "bandgap_0/GND" "opamp_0/Vp" 13.9055
+cap "Vref" "opamp_0/Vp" 0.111685
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_1000_n527#" "Vref" 0.0529622
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_1000_n845#" "Vref" 0.264104
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1000_n615#" 61.8165
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1000_n615#" "opamp_0/b_m15_m16_0/c_m16_0/G" 0.202478
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1000_n615#" "Vref" 66.4736
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1000_n615#" "bandgap_0/GND" -19.4656
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1000_n615#" "opamp_0/m31_m32/c_m32_0/D" 0.126527
+cap "bandgap_0/GND" "opamp_0/c_cap_1_2_0/M4" 82.0407
+cap "Vref" "opamp_0/c_cap_1_2_0/M4" 31.5886
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/bandgap_m3_2/G" 74.2166
+cap "opamp_0/c_cap_1_2_0/M4" "bandgap_0/bandgap_m3_2/S" 67.6304
+cap "Vref" "bandgap_0/bandgap_m3_2/S" 1107.76
+cap "opamp_0/b_m17_m18_0/c_m16_0/D" "bandgap_0/bandgap_m3_2/G" 0.00109832
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/bandgap_m3_2/S" 98.2665
+cap "bandgap_0/bandgap_m3_2/S" "m1_5548_n126#" 932.649
+cap "bandgap_0/bandgap_m3_2/D" "opamp_0/c_cap_1_2_0/M4" 7.25958
+cap "opamp_0/Vp" "m1_5548_n126#" -0.573001
+cap "bandgap_0/bandgap_m3_2/D" "Vref" 9.67332
+cap "opamp_0/b_m15_m16_0/c_m16_0/D" "m1_5548_n126#" 0.59941
+cap "bandgap_0/bandgap_m3_2/S" "bandgap_0/bandgap_m3_2/G" 1.00837
+cap "Vref" "opamp_0/b_m15_m16_0/c_m16_0/G" 1.9846
+cap "bandgap_0/bandgap_m3_2/D" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 6.25177
+cap "opamp_0/b_m15_m16_0/c_m16_0/G" "m1_5548_n126#" 13.8085
+cap "opamp_0/b_m15_m16_0/c_m16_0/G" "bandgap_0/bandgap_m3_2/G" 0.0301948
+cap "Vref" "opamp_0/c_cap_1_2_0/M4" 29.4604
+cap "opamp_0/c_cap_1_2_0/M4" "m1_5548_n126#" 31.7242
+cap "Vref" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 69.6525
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "m1_5548_n126#" 182.208
+cap "bandgap_0/bandgap_m3_2/D" "bandgap_0/bandgap_m3_2/S" -2.80647
+cap "opamp_0/c_cap_1_2_0/M4" "bandgap_0/bandgap_m3_2/G" 34.9803
+cap "Vref" "bandgap_0/bandgap_m3_2/G" 2.52295
+cap "bandgap_0/bandgap_m3_2/G" "bandgap_0/bandgap_m3_2/S" -3.5943
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "m1_5548_n126#" 22.9103
+cap "bandgap_0/bandgap_m3_2/G" "opamp_0/b_m17_m18_0/c_m16_0/D" 0.00197697
+cap "opamp_0/c_cap_1_2_0/M4" "m1_5548_n126#" 5.93205
+cap "bandgap_0/bandgap_m3_1/G" "Vref" 3.83546
+cap "bandgap_0/bandgap_m3_2/G" "opamp_0/b_m15_m16_0/c_m16_0/G" 0.0209041
+cap "opamp_0/b_m17_m18_0/c_m15_m17_0/sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_266_n588#" "m1_5548_n126#" 0.0310604
+cap "opamp_0/c_cap_1_2_0/M4" "Vref" 2.5591
+cap "m1_5548_n126#" "opamp_0/m20/D" 2.6548
+cap "bandgap_0/bandgap_m3_1/G" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 0.394084
+cap "m1_5548_n126#" "bandgap_0/bandgap_m3_2/S" 985.8
+cap "bandgap_0/bandgap_m3_2/G" "Vref" 16.6286
+cap "opamp_0/b_m17_m18_0/c_m16_0/D" "m1_5548_n126#" 4.31651
+cap "bandgap_0/bandgap_m3_2/S" "Vref" 1055.48
+cap "bandgap_0/bandgap_m3_1/G" "bandgap_0/bandgap_m3_2/S" 0.57243
+cap "m1_5548_n126#" "opamp_0/b_m15_m16_0/c_m16_0/G" 16.8224
+cap "opamp_0/c_cap_1_2_0/M4" "bandgap_0/bandgap_m3_2/G" 1.95113
+cap "opamp_0/c_cap_1_2_0/M4" "bandgap_0/bandgap_m3_2/S" 3.88334
+cap "m1_5548_n126#" "opamp_0/b_m17_m18_0/c_m15_m17_0/sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_208_n500#" 0.420717
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "m1_5548_n126#" 1.17313
+cap "bandgap_0/bandgap_m3_1/G" "opamp_0/m26/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_1056_n788#" 0.211532
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" "m1_5548_n126#" 1012.52
+cap "bandgap_0/bandgap_m3_1/G" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" 1.15762
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "m1_5548_n126#" 10.472
+cap "bandgap_0/bandgap_m3_1/G" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 0.619809
+cap "Vref" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" 1063.09
+cap "bandgap_0/bandgap_m3_1/G" "opamp_0/m26/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_998_n700#" 0.116377
+cap "bandgap_0/bandgap_m3_1/G" "opamp_0/m26/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_998_n700#" 0.0404757
+cap "m1_5548_n126#" "opamp_0/m26/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_1056_n788#" 1.01353
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "m1_5548_n126#" 14.7636
+cap "m1_5548_n126#" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_0/R1" 0.543863
+cap "Vref" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_0/R1" 11.0809
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" "m1_5548_n126#" 670.369
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_0/R1" 0.50584
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_0/R1" "opamp_0/m25/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_1056_n788#" 0.971695
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" "Vref" 1024
+cap "opamp_0/m25/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_998_n700#" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_0/R1" 0.148477
+cap "m1_5548_n126#" "opamp_0/m25/S" 22.2521
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_0/R1" -4.42216
+cap "Vref" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/R1" 0.646175
+cap "m1_5548_n126#" "opamp_0/m26/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_998_n700#" 3.06731
+cap "Vref" "bandgap_0/bandgap_m3_1/G" 15.2234
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/bandgap_m3_1/G" 0.277863
+cap "opamp_0/m25/S" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_0/R1" 0.241507
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" "bandgap_0/bandgap_m3_1/G" -3.12206
+cap "opamp_0/m25/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_1056_n788#" "m1_5548_n126#" 1.01788
+cap "opamp_0/m25/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_998_n700#" "m1_5548_n126#" 3.07322
+cap "Vref" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" 1080.9
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" -2.29164
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" "m1_5548_n126#" 448.254
+cap "m1_5548_n126#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 23.3556
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_0/R1" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" -4.87795
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/R1" "Vref" 4.3429
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" "Vref" 7.72553
+cap "opamp_0/m25/S" "m1_5548_n126#" 26.9389
+cap "Vref" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_0/R1" 18.5897
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vref" 19.0629
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 11.8329
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "Vref" -0.301017
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" 464.281
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" 2.13548
+cap "Vref" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 4.95078
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" "Vref" 546.173
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 48.5113
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 0.533254
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" -19.4817
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/R1" "Vref" 0.363185
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" 35.5795
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 1.16788
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_0/R1" "Vref" 0.841248
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" "Vref" 1354.54
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" "Vref" 1.90741
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" -1.04154
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" 3.23258
+cap "Vref" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" 718.663
+cap "Vref" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 21.352
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" "R2/sky130_fd_pr__res_high_po_0p35_QC752G_0/R2" -0.630722
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" 157.33
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" -3.3271
+cap "R2/sky130_fd_pr__res_high_po_0p35_QC752G_0/R2" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" 2.98704
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 1.13923
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 30.9148
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" 46.0217
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" "Vref" 262.284
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" 26.3432
+cap "Vref" "R2/sky130_fd_pr__res_high_po_0p35_QC752G_0/R2" 1.23231
+cap "Vref" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" 1.36488
+cap "Vref" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" 0.143638
+cap "Vref" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Emitter" 718.663
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" 35.56
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Collector" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" 293.838
+cap "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" 0.202328
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Collector" 33.676
+cap "R2/sky130_fd_pr__res_high_po_0p35_QC752G_0/R2" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Emitter" 1.07378
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Emitter" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" 69.7741
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Emitter" 4.25261
+cap "Vref" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" -0.775686
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Collector" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 1.61022
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vref" 24.3939
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Collector" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" -1.94754
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Emitter" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Collector" -14.9411
+cap "Vref" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Collector" 241.792
+cap "Vref" "opamp_1/Vout" 2.39149
+cap "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Emitter" 105.479
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "Vref" 1.20476
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Collector" 0.0689516
+cap "Vref" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" 0.00293881
+cap "Vref" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Emitter" 718.663
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Collector" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" -1.83298
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Collector" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Emitter" -39.2661
+cap "Vref" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" -1.46735
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Collector" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" 838.448
+cap "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 57.8493
+cap "Vref" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Collector" 318.361
+cap "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" "opamp_1/Vout" 3.97222
+cap "Vref" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 25.2227
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Collector" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 3.87136
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" 1.14512
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vref" 1.00891
+cap "Rgn" "Vref" -1.46735
+cap "Vref" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 12.215
+cap "Vref" "opamp_1/m25/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_998_n700#" 4.85804
+cap "Vref" "opamp_1/m25/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_1056_n788#" 29.1073
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Collector" "Rgn" 1271
+cap "Vref" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Emitter" 718.663
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Collector" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Emitter" -39.2661
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Rgn" 0.0575491
+cap "opamp_1/m25/S" "Vref" 6.333
+cap "Rgn" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 13.8895
+cap "Rgn" "opamp_1/m25/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_1056_n788#" 0.927992
+cap "Rgn" "opamp_1/m25/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_998_n700#" 2.94824
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Collector" "Vref" 340.924
+cap "Rgn" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Emitter" 105.479
+cap "opamp_1/m25/S" "Rgn" 30.5381
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Rgn" 13.9805
+cap "Vref" "opamp_1/m25/S" 3.60281
+cap "Rgn" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,3]/Emitter" 17.9315
+cap "Rgn" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,3]/Collector" 744.848
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,3]/Collector" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,3]/Emitter" -6.67524
+cap "Rgn" "opamp_1/m26/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_1056_n788#" 0.924184
+cap "opamp_1/m25/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_1056_n788#" "Vref" 12.5639
+cap "Rgn" "opamp_1/m25/S" 15.7938
+cap "Rgn" "opamp_1/m26/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_998_n700#" 2.9428
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vref" 11.6745
+cap "opamp_1/m25/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_998_n700#" "Vref" 1.55453
+cap "Rgn" "Vref" -0.249449
+cap "Vref" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,3]/Emitter" 123.452
+cap "Vref" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,3]/Collector" 253.24
+cap "Rgn" "bandgap_0/GND" 415.098
+cap "Rgn" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 17.6638
+cap "Vref" "bandgap_0/GND" 14.2935
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "Rgn" 1.1496
+cap "Rgn" "opamp_1/b_m15_m16_0/c_m16_0/G" 18.7692
+cap "opamp_1/c_cap_1_2_0/M4" "Vref" 4.91649
+cap "Rgn" "opamp_1/b_m17_m18_0/c_m15_m17_0/sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_208_n500#" 0.413469
+cap "Rgn" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 13.4492
+cap "Rgn" "opamp_1/c_cap_1_2_0/M4" 14.6342
+cap "Rgn" "opamp_1/m20/D" 2.54206
+cap "opamp_1/b_m15_m16_0/c_m16_0/B" "Vref" 14.2935
+cap "opamp_1/b_m15_m16_0/c_m16_0/B" "Rgn" 387.313
+cap "Vref" "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 0.805608
+cap "Rgn" "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 4.04267
+cap "Rgn" "opamp_1/b_m17_m18_0/c_m16_0/D" 4.16678
+cap "Rgn" "opamp_1/b_m17_m18_0/c_m15_m17_0/sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_266_n588#" 0.0299354
+cap "Vn" "Rgn" -0.573001
+cap "opamp_1/c_cap_1_2_0/M4" "Vref" 26.5239
+cap "opamp_1/c_cap_1_2_0/M4" "opamp_1/b_m15_m16_0/c_m16_0/B" 1.85962e-15
+cap "opamp_1/b_m15_m16_0/c_m16_0/B" "Rgn" 325.64
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Rgn" 188.628
+cap "Rgn" "opamp_1/b_m15_m16_0/c_m16_0/G" 10.8479
+cap "opamp_1/b_m15_m16_0/c_m16_0/D" "Rgn" 0.58719
+cap "opamp_1/b_m15_m16_0/c_m16_0/B" "Vref" 26.7693
+cap "Vref" "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 60.6595
+cap "opamp_1/b_m15_m16_0/c_m16_0/B" "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" -2.10839
+cap "Vref" "opamp_1/b_m15_m16_0/c_m16_0/G" 3.4931
+cap "opamp_1/c_cap_1_2_0/M4" "Rgn" 30.0304
+cap "Vn" "opamp_1/m3_m4/c_m2_0/S" 0.557112
+cap "opamp_1/c_cap_1_2_0/M4" "Vref" 27.6086
+cap "opamp_1/m31_m32/c_m32_0/D" "Vref" 0.462205
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vn" 0.107354
+cap "Vref" "opamp_1/m3_m4/c_m2_0/S" 67.803
+cap "Vn" "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 0.00225245
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_1/m3_m4/c_m2_0/S" -0.0904365
+cap "Rgn" "Vn" -0.573001
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vref" 103.519
+cap "Vref" "opamp_1/b_m15_m16_0/c_m16_0/G" 11.6304
+cap "Vref" "opamp_1/m31_m32/c_m32_0/sky130_fd_pr__nfet_g5v0d10v5_RJ9VG4_0/a_n50_n188#" 1.3522
+cap "Vref" "opamp_1/m3_m4/c_m2_0/G" 1.24518
+cap "Vref" "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 18.1822
+cap "Vref" "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 20.7359
+cap "Vref" "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 56.4931
+cap "Vref" "opamp_1/m1_m2/c_m2_0/S" 76.7502
+cap "Vref" "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 101.182
+cap "Vref" "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 27.6086
+cap "Vref" "opamp_1/GND" 75.5093
+cap "Vref" "opamp_1/m3_m4/c_m2_0/G" 1.28433
+cap "opamp_1/m1_m2/c_m2_0/G" "Vref" 1.28433
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vref" 105.47
+cap "Vref" "opamp_1/m1_m2/c_m2_0/G" 1.24518
+cap "opamp_1/GND" "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" -1.96061
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "Vref" 16.0272
+cap "opamp_1/GND" "Vref" 93.9073
+cap "bandgap_0/GND" "VDD" 81.8807
+cap "opamp_0/Vref" "bandgap_0/GND" 619.308
+cap "opamp_0/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" "bandgap_0/GND" -0.00890753
+cap "VDD" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 83.6977
+cap "opamp_0/Vref" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 311.902
+cap "opamp_0/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" -0.0428622
+cap "VDD" "opamp_0/m1_m2/c_m2_0/G" 2.03644
+cap "opamp_0/Vref" "opamp_0/m1_m2/c_m2_0/G" 19.8099
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "VDD" 49.1107
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_0/Vref" 23.4682
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_0/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" -0.0636342
+cap "bandgap_0/GND" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" -25.0288
+cap "bandgap_0/GND" "opamp_0/m1_m2/c_m2_0/G" 0.974624
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "bandgap_0/GND" -0.0786646
+cap "opamp_0/Vref" "VDD" -6.20939
+cap "opamp_0/m1_m2/c_m2_0/G" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" -1.26256
+cap "opamp_0/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" "opamp_0/Vref" 0.55736
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_0/m1_m2/c_m2_0/G" -0.00408969
+cap "bandgap_0/GND" "opamp_0/Vref" 16.623
+cap "opamp_0/m1_m2/c_m2_0/G" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" -0.0101852
+cap "opamp_0/m1_m2/c_m2_0/G" "bandgap_0/GND" 2.72958
+cap "opamp_0/m1_m2/c_m2_0/G" "opamp_0/Vref" 1.39202
+cap "Vref" "opamp_0/m1_m2/c_m2_0/G" 3.56304
+cap "opamp_0/m1_m2/c_m2_0/G" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" -0.000404918
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "bandgap_0/GND" 1.88436
+cap "bandgap_0/GND" "Vref" 13.3115
+cap "opamp_0/m1_m2/c_m2_0/G" "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1000_n933#" 0.310132
+cap "bandgap_0/GND" "opamp_0/m1_m2/c_m2_0/G" 2.32694
+cap "bandgap_0/GND" "opamp_0/b_m15_m16_0/c_m16_0/G" 6.44058
+cap "bandgap_0/GND" "opamp_0/m31_m32/c_m32_0/D" 0.130755
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_0/b_m15_m16_0/c_m16_0/G" -0.00754563
+cap "bandgap_0/GND" "Vref" 2.56112
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_0/m31_m32/c_m32_0/D" -0.00320792
+cap "opamp_0/c_cap_1_2_0/M4" "opamp_0/Vp" -3.55271e-15
+cap "bandgap_0/GND" "opamp_0/Vp" 2.54986
+cap "Vref" "opamp_0/b_m15_m16_0/c_m16_0/G" 12.8491
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1000_n933#" "opamp_0/b_m15_m16_0/c_m16_0/G" 0.532124
+cap "opamp_0/b_m15_m16_0/c_m15_m17_0/sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_266_n588#" "bandgap_0/GND" 0.218472
+cap "Vref" "opamp_0/m31_m32/c_m32_0/D" 0.488664
+cap "opamp_0/b_m15_m16_0/c_m15_m17_0/sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_266_n588#" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" -0.0020349
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_0/Vp" 0.128752
+cap "opamp_0/m31_m32/c_m31_0/sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/G0" "bandgap_0/GND" 0.370186
+cap "opamp_0/b_m15_m16_0/c_m16_0/G" "opamp_0/Vp" 0.00679626
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_0/m31_m32/c_m31_0/sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/G0" -0.00355428
+cap "m1_5548_n126#" "opamp_0/Vp" -0.201761
+cap "opamp_0/Vp" "opamp_0/m31_m32/c_m32_0/D" 0.022944
+cap "Vref" "opamp_0/Vp" 0.319175
+cap "bandgap_0/bandgap_m7_0/sky130_fd_pr__nfet_g5v0d10v5_4GJ86D_0/a_n1000_n933#" "opamp_0/Vp" 0.322317
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/GND" -0.0129937
+cap "bandgap_0/bandgap_m3_2/S" "m1_5548_n126#" 5.12791
+cap "bandgap_0/bandgap_m3_2/S" "opamp_0/c_cap_1_2_0/M4" 0.0319127
+cap "bandgap_0/bandgap_m3_2/S" "opamp_0/b_m15_m16_0/c_m16_0/D" 0.576564
+cap "opamp_0/b_m15_m16_0/c_m16_0/G" "m1_5548_n126#" 13.502
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_0/b_m15_m16_0/c_m16_0/G" -0.00779128
+cap "Vref" "opamp_0/b_m15_m16_0/c_m16_0/G" 1.9846
+cap "bandgap_0/bandgap_m3_2/S" "opamp_0/b_m15_m16_0/c_m16_0/G" 2.21684
+cap "bandgap_0/bandgap_m3_2/sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_158_n488#" "opamp_0/b_m15_m16_0/c_m16_0/D" 0.063693
+cap "opamp_0/Vp" "m1_5548_n126#" -0.201761
+cap "bandgap_0/bandgap_m3_2/D" "opamp_0/b_m15_m16_0/c_m16_0/G" 0.0425772
+cap "opamp_0/c_cap_1_2_0/M4" "m1_5548_n126#" 0.340342
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "m1_5548_n126#" -0.000340257
+cap "m1_5548_n126#" "opamp_0/b_m15_m16_0/c_m16_0/D" 0.750421
+cap "Vref" "m1_5548_n126#" 0.338246
+cap "Vref" "opamp_0/b_m15_m16_0/c_m16_0/D" 0.134708
+cap "Vref" "opamp_0/m20/D" 0.600596
+cap "bandgap_0/bandgap_m3_1/D" "opamp_0/b_m15_m16_0/c_m16_0/G" 0.143477
+cap "bandgap_0/bandgap_m3_1/D" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 1.81012
+cap "opamp_0/m20/D" "bandgap_0/bandgap_m3_2/S" 4.21729
+cap "m1_5548_n126#" "opamp_0/m20/D" 3.504
+cap "bandgap_0/bandgap_m3_2/S" "opamp_0/b_m17_m18_0/c_m15_m17_0/sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_266_n588#" 0.260063
+cap "m1_5548_n126#" "bandgap_0/bandgap_m3_2/S" 2.15668
+cap "bandgap_0/bandgap_m3_1/sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_158_n488#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 6.14762
+cap "opamp_0/b_m15_m16_0/c_m16_0/G" "Vref" 1.19429
+cap "Vref" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 10.0324
+cap "bandgap_0/bandgap_m3_1/D" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 1.82828
+cap "opamp_0/b_m15_m16_0/c_m16_0/G" "bandgap_0/bandgap_m3_2/S" 17.2269
+cap "bandgap_0/bandgap_m3_2/S" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 25.2255
+cap "m1_5548_n126#" "opamp_0/b_m15_m16_0/c_m16_0/G" 16.9468
+cap "m1_5548_n126#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 11.5347
+cap "opamp_0/b_m17_m18_0/c_m16_0/D" "bandgap_0/bandgap_m3_2/S" 0.109861
+cap "m1_5548_n126#" "opamp_0/b_m17_m18_0/c_m16_0/D" 4.00161
+cap "bandgap_0/bandgap_m3_1/sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_158_n488#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 10.7457
+cap "Vref" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 13.8514
+cap "opamp_0/b_m17_m18_0/c_m15_m17_0/sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_208_n500#" "bandgap_0/bandgap_m3_2/S" 0.00549879
+cap "m1_5548_n126#" "opamp_0/b_m17_m18_0/c_m15_m17_0/sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_208_n500#" 0.420717
+cap "bandgap_0/bandgap_m3_2/S" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 35.4019
+cap "m1_5548_n126#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 21.5571
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "bandgap_0/bandgap_m3_1/sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_158_n488#" 22.6144
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" 33.0906
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vref" 25.925
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "bandgap_0/bandgap_m3_0/sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_158_n488#" 12.3314
+cap "m1_5548_n126#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 40.3476
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 39.955
+cap "bandgap_0/bandgap_m3_1/sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_158_n488#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 47.2198
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "bandgap_0/bandgap_m3_0/D" 1.0388
+cap "bandgap_0/bandgap_m3_0/sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_158_n488#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 24.8432
+cap "bandgap_0/bandgap_m3_0/D" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 1.26103
+cap "bandgap_0/bandgap_m3_1/D" "opamp_0/m26/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_1056_n788#" 0.0415306
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" "m1_5548_n126#" 37.1705
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "bandgap_0/bandgap_m3_1/D" 2.08863
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "Vref" 21.6269
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "m1_5548_n126#" 24.7046
+cap "bandgap_0/bandgap_m3_1/D" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 2.53308
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" "opamp_0/m26/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_1056_n788#" 1.23655
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 56.8346
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "bandgap_0/bandgap_m3_0/D" 2.85996
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" "opamp_0/m25/D" 1.61343
+cap "Vref" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 23.7769
+cap "opamp_0/m25/S" "bandgap_0/bandgap_m3_0/D" 0.0415306
+cap "bandgap_0/bandgap_m3_0/sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_158_n488#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 15.9823
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/bandgap_m3_0/D" 3.10032
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" "m1_5548_n126#" 9.99446
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/bandgap_m3_0/sky130_fd_pr__nfet_g5v0d10v5_SNXN39_0/a_158_n488#" 33.1222
+cap "m1_5548_n126#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 14.7072
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 24.5555
+cap "m1_5548_n126#" "opamp_0/m25/S" 24.5744
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" "opamp_0/m25/S" 2.76234
+cap "Vref" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 12.7917
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R2" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 0.96831
+cap "m1_5548_n126#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 37.0045
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "m1_5548_n126#" 13.2934
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_0/m25/D" -0.905756
+cap "opamp_0/m25/D" "m1_5548_n126#" 3.07322
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" "opamp_0/m25/S" 0.000280751
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "m1_5548_n126#" 24.4968
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R2" 0.0879841
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 0.985537
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_0/m25/S" -0.000644666
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" 35.8618
+cap "m1_5548_n126#" "opamp_0/m25/S" 25.7889
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" "opamp_0/m25/D" 2.53024
+cap "Vref" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 12.4647
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" "opamp_0/m25/D" -0.517231
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" 0.745343
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" 48.1436
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vref" 16.6984
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" "opamp_0/m25/S" 1.82384
+cap "opamp_0/m25/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_1056_n788#" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" 0.00174821
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" -0.326599
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" 18.9802
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" 151.807
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" 23.0412
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 77.1232
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" 181.049
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 40.3476
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 25.3524
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" -0.99593
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" 129.126
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" 12.391
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vref" 19.533
+cap "Vref" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 27.4834
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" "opamp_0/m25/D" 0.00214745
+cap "opamp_0/m25/S" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" 0.000561352
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" 0.00653181
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 5.48043
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Base" 32.8047
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" -21.0786
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "Vref" 0.132241
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" 2.81761
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "Vref" 0.105569
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" 6.21375
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" -2.0872
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 65.5029
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 42.4336
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 352.554
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 21.5859
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Base" 29.4936
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Base" 34.6576
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vref" 10.7759
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 41.629
+cap "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 0.000413291
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Base" -0.313027
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" 3.54839
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" -1.04451
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 16.4577
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 7.63301
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" 23.742
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Base" 305.352
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "Vref" 10.7439
+cap "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/R1" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 30.363
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" -1.03504
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" 8.87038
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Base" 28.0515
+cap "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 65.4312
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Emitter" 1.07378
+cap "Vref" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 12.3066
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 21.5859
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" 31.1227
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Base" 32.1705
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 65.5029
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Emitter" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 37.2404
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 128.255
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Base" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" -8.47988
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Emitter" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" 3.1714
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "Vref" -0.00843325
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 50.7786
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" 7.38895
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" -0.971548
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 420.436
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Base" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 335.531
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Base" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" -0.737981
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" -10.9241
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "Vref" 13.1796
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 16.4363
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Emitter" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 47.574
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 8.62895
+cap "Vref" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" -0.0249075
+cap "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 4.13658
+cap "Vref" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 12.7247
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" 10.7379
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 29.8703
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Base" 578.346
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Emitter" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 49.1903
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Base" 47.6439
+cap "Vref" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 20.8878
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" -15.9823
+cap "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Base" -19.4492
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Emitter" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 58.9618
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Base" -0.41798
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" 41.7122
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 44.6488
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" 18.8821
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Base" 198.642
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "Rgn" 12.2223
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vref" 0.508988
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Rgn" 21.6228
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Base" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 8.30202
+cap "opamp_1/m25/D" "Rgn" 2.94824
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Base" 14.5202
+cap "opamp_1/m25/D" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Base" 3.11551
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "Vref" 8.55319
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Emitter" 1.96761
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vref" 6.16239
+cap "opamp_1/m25/D" "m1_14976_412#" -0.58766
+cap "opamp_1/m25/S" "Rgn" 29.2565
+cap "opamp_1/m25/D" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" -1.28348
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Emitter" 24.1679
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Base" "opamp_1/m25/S" 5.54768
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Emitter" 23.8221
+cap "opamp_1/m25/D" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Emitter" -3.18478e-18
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Rgn" 1.78595
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Base" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 1.19931
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "Rgn" 20.9147
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Rgn" 44.6488
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,4]/Base" "opamp_1/m25/S" 2.69463
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,4]/Base" 6.55527
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,4]/Base" "Rgn" 14.3603
+cap "Vref" "opamp_1/m25/S" 0.261903
+cap "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,4]/Base" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 21.7841
+cap "Vref" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 13.5332
+cap "opamp_1/m25/D" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,4]/Base" 1.61343
+cap "Vref" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 16.3454
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,3]/Emitter" 8.36235
+cap "opamp_1/m25/S" "Rgn" 18.8731
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Rgn" 44.6488
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vref" 19.4654
+cap "opamp_1/m26/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_1056_n788#" "Rgn" 0.614561
+cap "opamp_1/m26/sky130_fd_pr__nfet_g5v0d10v5_ZZA6K9_0/a_1056_n788#" "Vref" 0.261903
+cap "bandgap_0/GND" "Rgn" 30.0956
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "Rgn" 29.2864
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "Vref" 18.504
+cap "Vref" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 6.36779
+cap "Rgn" "opamp_1/m20/D" 3.49059
+cap "Vref" "opamp_1/b_m15_m16_0/c_m16_0/G" 2.24525
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Rgn" 18.3698
+cap "Vref" "opamp_1/m20/D" 0.454351
+cap "opamp_1/b_m15_m16_0/c_m16_0/B" "Rgn" 2.06149
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vref" 8.00862
+cap "opamp_1/c_cap_1_2_0/M4" "Rgn" 0.123531
+cap "Rgn" "opamp_1/b_m17_m18_0/c_m15_m17_0/sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_266_n588#" 0.145413
+cap "Vref" "opamp_1/b_m17_m18_0/c_m15_m17_0/sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_266_n588#" 0.0912661
+cap "opamp_1/b_m17_m18_0/c_m16_0/D" "Rgn" 3.87156
+cap "Rgn" "opamp_1/b_m17_m18_0/c_m15_m17_0/sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_208_n500#" 0.413469
+cap "Rgn" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 10.1411
+cap "Rgn" "opamp_1/b_m15_m16_0/c_m16_0/G" 22.2485
+cap "opamp_1/b_m15_m16_0/c_m16_0/G" "Rgn" 11.0607
+cap "Rgn" "Vn" -0.234043
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Rgn" -0.000394699
+cap "Vref" "opamp_1/b_m15_m16_0/c_m16_0/D" 0.113994
+cap "Rgn" "opamp_1/c_cap_1_2_0/M4" 0.141546
+cap "Rgn" "opamp_1/b_m15_m16_0/c_m16_0/B" 2.76592
+cap "opamp_1/b_m15_m16_0/c_m16_0/G" "Vref" 3.76081
+cap "Vref" "opamp_1/b_m15_m16_0/c_m15_m17_0/sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_266_n588#" 0.0674909
+cap "Vref" "Rgn" 0.260875
+cap "Rgn" "opamp_1/b_m15_m16_0/c_m16_0/D" 0.765633
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vn" 0.000750817
+cap "Vref" "opamp_1/b_m15_m16_0/c_m16_0/G" 11.7482
+cap "opamp_1/b_m15_m16_0/c_m16_0/G" "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" -0.00749408
+cap "opamp_1/c_cap_1_2_0/M4" "Vn" 1.77636e-15
+cap "opamp_1/b_m15_m16_0/c_m16_0/G" "opamp_1/m3_m4/c_m2_0/S" -0.00599878
+cap "opamp_1/b_m15_m16_0/c_m16_0/G" "opamp_1/m31_m32/c_m32_0/D" 2.84217e-14
+cap "opamp_1/b_m15_m16_0/c_m16_0/G" "Vn" 0.0436486
+cap "Vref" "opamp_1/m3_m4/c_m2_0/S" 2.28216
+cap "Vref" "opamp_1/m31_m32/c_m32_0/D" 0.451663
+cap "Vref" "Vn" 0.233033
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "Vn" 0.247671
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_1/m31_m32/c_m32_0/D" -0.00328745
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_1/m3_m4/c_m2_0/S" -0.0301455
+cap "Rgn" "Vn" -0.234043
+cap "opamp_1/m31_m32/c_m32_0/D" "Vn" 0.0230159
+cap "opamp_1/m3_m4/c_m2_0/S" "Vn" 0.686791
+cap "opamp_1/m3_m4/c_m2_0/S" "opamp_1/m31_m32/c_m32_0/D" -0.00236168
+cap "Vref" "opamp_1/m31_m32/c_m31_0/sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/G0" 0.131397
+cap "Vref" "opamp_1/m1_m2/c_m2_0/S" 13.9485
+cap "Vref" "opamp_1/m1_m2/c_m2_0/G" 1.54092
+cap "opamp_1/Vref" "opamp_1/GND" 14.3737
+cap "opamp_1/m1_m2/c_m2_0/G" "opamp_1/Vref" 1.5938
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_1/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" -0.0593919
+cap "opamp_1/Vref" "opamp_1/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" 0.530354
+cap "opamp_1/Vref" "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 311.917
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_1/m1_m2/c_m2_0/G" -1.25746
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_1/m1_m2/c_m2_0/G" -0.00258433
+cap "opamp_1/Vref" "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 23.4506
+cap "opamp_1/GND" "opamp_1/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" -0.0083137
+cap "opamp_1/Vref" "opamp_1/m1_m2/c_m2_0/G" 19.9986
+cap "opamp_1/GND" "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" -25.0288
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_1/GND" -0.0464804
+cap "opamp_1/Vref" "opamp_1/GND" 616.5
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_1/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" -0.0400047
+cap "opamp_0/GND" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" -0.24858
+cap "opamp_0/mr2/S" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 83.6977
+cap "opamp_0/GND" "opamp_0/mr2/S" 81.749
+cap "opamp_0/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" "opamp_0/Vref" 13.8456
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_0/mr2/S" 49.7479
+cap "opamp_0/Vref" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 275.247
+cap "opamp_0/Vref" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 23.2311
+cap "opamp_0/GND" "opamp_0/Vref" 587.481
+cap "opamp_0/Vref" "opamp_0/mr2/S" -5.21506
+cap "opamp_0/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" -0.0885818
+cap "opamp_0/GND" "opamp_0/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" -0.0184089
+cap "opamp_0/m1_m2/c_m2_0/G" "opamp_0/Vref" 0.110736
+cap "opamp_0/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" -0.131511
+cap "opamp_0/GND" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" -24.8098
+cap "opamp_0/m1_m2/c_m2_0/G" "opamp_0/GND" 0.0680926
+cap "opamp_0/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" "opamp_0/GND" -0.454253
+cap "opamp_0/m1_m2/c_m2_0/G" "opamp_0/Vref" 0.940081
+cap "opamp_0/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" "opamp_0/Vref" 12.9193
+cap "opamp_0/m1_m2/c_m2_0/G" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" -0.647898
+cap "opamp_0/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" -2.30035
+cap "opamp_0/mr2/S" "opamp_0/m1_m2/c_m2_0/G" 0.978488
+cap "opamp_0/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" -0.15651
+cap "opamp_0/m25/D" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" -0.583753
+cap "opamp_0/m25/D" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" 1.19008
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" -5.68434e-14
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_0/m25/D" -1.3852
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" 329.749
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" 1.74584
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" 699.808
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" 5.05665
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" 1.45625
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 75.2907
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 20.2027
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 991.902
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" -0.24704
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" -0.0971548
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" 39.6908
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 26.5323
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 75.2907
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 819.946
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 26.5323
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" 574.728
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 46.8531
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 20.2027
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 165.225
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" 38.1585
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" 11.9967
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" 5.46317
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" 17.9255
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 3.40303
+cap "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" -0.101371
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" -8.60564
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" 2.84578
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/B" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" -0.0293456
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" 106.345
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/B" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" -0.0954084
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/B" 3.09101
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/B" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 166.084
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/B" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" 493.179
+cap "opamp_1/m25/D" "m1_14976_412#" -0.584534
+cap "opamp_1/m25/D" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" 1.10317
+cap "opamp_1/m25/D" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" -1.22331
+cap "opamp_1/m1_m2/c_m2_0/G" "opamp_1/Vref" 0.940081
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_1/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" -2.30035
+cap "opamp_1/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" -0.15651
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_1/m1_m2/c_m2_0/G" -0.647898
+cap "opamp_1/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" "opamp_1/GND" -0.454253
+cap "opamp_1/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" "opamp_1/Vref" 12.9193
+cap "opamp_1/Vref" "opamp_1/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" 13.8726
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_1/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" -0.0914393
+cap "opamp_1/Vref" "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 275.455
+cap "opamp_1/Vref" "opamp_1/m1_m2/c_m2_0/G" 0.110736
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_1/GND" -0.154935
+cap "opamp_1/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" "opamp_1/GND" -0.0190027
+cap "opamp_1/Vref" "opamp_1/GND" 587.916
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_1/m1_m2/c_m2_0/sky130_fd_pr__nfet_g5v0d10v5_Y3KDPX_0/D" -0.135753
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_1/GND" -24.8276
+cap "opamp_1/Vref" "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 23.259
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_0/m5_m6/S" 35.3153
+cap "opamp_0/m5_m6/S" "opamp_0/m1_m2/c_m2_0/G" 0.044534
+cap "opamp_0/m5_m6/S" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 44.0051
+cap "opamp_0/m5_m6/S" "opamp_0/m1_m2/c_m1_0/B" 28.4291
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_0/m5_m6/S" 6.74785
+cap "opamp_0/m5_m6/S" "opamp_0/mr1/D" 10.6998
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_0/m5_m6/S" 2.77692
+cap "opamp_0/Vref" "opamp_0/m5_m6/S" 1.81861
+cap "opamp_0/mr1/D" "opamp_0/m5_m6/S" 0.00679529
+cap "opamp_0/m23/G" "opamp_0/m27/D" -0.192944
+cap "opamp_0/m23/G" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" 0.14052
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" 337.211
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_0/m23/S" -6.88548
+cap "opamp_0/m27/D" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" 706.046
+cap "opamp_0/m27/D" "opamp_0/m23/S" -2.90034
+cap "opamp_0/m23/S" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" 8.41681
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" 82.3915
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" 1029.22
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 7.23952
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" -2.27374e-13
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" 90.3835
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 75.2907
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 13.3119
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 10.2149
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" 1155.79
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 75.2907
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" 105.334
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 10.2149
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 7.23952
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 13.3119
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/B" 210.637
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_1/m23/S" -6.86741
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/B" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" 706.046
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/B" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 67.4409
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "opamp_1/m23/S" -2.89272
+cap "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/B" "opamp_1/m23/S" 8.39472
+cap "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" "opamp_1/m23/G" 0.14052
+cap "opamp_1/m23/G" "opamp_1/m27/D" -0.192944
+cap "opamp_1/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_1/mr2/S" -0.0137651
+cap "opamp_1/Vref" "opamp_1/mr2/S" 0.00867176
+cap "opamp_0/VDD" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 174.706
+cap "opamp_0/VDD" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 115.634
+cap "opamp_0/m23/G" "opamp_0/m28/S" 0.000697369
+cap "opamp_0/m23/G" "opamp_0/m27/D" -0.00095754
+cap "opamp_0/m24/B" "opamp_0/m28/S" -5.96324
+cap "opamp_0/c_cap_1_2_1/M3" "opamp_0/m24/B" 131.36
+cap "opamp_0/m27/D" "opamp_0/m28/S" 283.758
+cap "opamp_0/m28/G" "opamp_0/m28/S" 54.3526
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_0/m28/S" 1.77636e-15
+cap "opamp_0/m28/G" "opamp_0/c_cap_1_2_1/M3" -2.15058
+cap "opamp_0/m27/D" "opamp_0/m24/B" 388.653
+cap "opamp_0/m28/G" "opamp_0/m24/B" 711.276
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_0/m24/B" -1.97215e-31
+cap "opamp_0/m28/G" "opamp_0/m27/D" -0.905879
+cap "opamp_0/m23/G" "opamp_0/m28/S" 0.00154088
+cap "opamp_0/c_cap_1_2_1/M3" "opamp_0/m28/S" 119.068
+cap "opamp_0/c_cap_1_2_1/M3" "opamp_0/m27/S" 507.108
+cap "opamp_0/c_cap_1_2_1/M3" "opamp_0/m28/S" 362.423
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_0/m27/S" 19.142
+cap "opamp_0/c_cap_1_2_1/M3" "opamp_1/c_cap_1_2_1/M3" 75.2907
+cap "opamp_0/m28/S" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 13.4239
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 26.5323
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_1/c_cap_1_2_1/M3" 20.2027
+cap "opamp_0/c_cap_1_2_1/M3" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 20.2027
+cap "opamp_1/m28/S" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 13.4239
+cap "opamp_1/c_cap_1_2_1/M3" "opamp_0/c_cap_1_2_1/M3" 75.2907
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 26.5323
+cap "opamp_1/c_cap_1_2_1/M3" "opamp_1/m28/S" 409.807
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_1/m27/S" 19.142
+cap "opamp_1/c_cap_1_2_1/M3" "opamp_1/m27/S" 573.265
+cap "opamp_1/m28/G" "opamp_1/c_cap_1_2_1/M3" -2.16866
+cap "opamp_1/m27/D" "opamp_1/m28/G" -0.913492
+cap "opamp_1/m24/B" "opamp_1/m28/G" 713.774
+cap "opamp_1/m28/S" "opamp_1/m28/G" 53.4045
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_1/m24/B" 1.6014e-15
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_1/m28/S" -1.77636e-15
+cap "opamp_1/m24/B" "opamp_1/c_cap_1_2_1/M3" 65.1912
+cap "opamp_1/m27/D" "opamp_1/m24/B" 389.407
+cap "opamp_1/m28/S" "opamp_1/c_cap_1_2_1/M3" 71.5447
+cap "opamp_1/m27/D" "opamp_1/m28/S" 283.402
+cap "opamp_1/m24/B" "opamp_1/m28/S" -5.13835
+cap "opamp_1/m28/S" "opamp_1/m23/G" 0.000697369
+cap "opamp_1/m27/D" "opamp_1/m23/G" -0.00095754
+cap "opamp_0/VDD" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" 174.706
+cap "opamp_0/VDD" "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 68.7686
+cap "opamp_0/m24/B" "opamp_0/m27/G" 0.00773404
+cap "opamp_0/m24/B" "opamp_0/Vout" -1.13687e-13
+cap "opamp_0/Vout" "opamp_0/m27/G" -5.27994
+cap "opamp_0/m28/G" "opamp_0/m24/B" 1391.23
+cap "opamp_0/Vout" "opamp_0/m24/B" 724.469
+cap "opamp_0/m27/G" "opamp_0/m24/B" 13.7734
+cap "opamp_0/m28/G" "opamp_0/m27/G" -9.81139
+cap "opamp_1/c_cap_1_2_1/M3" "opamp_0/Vout" 17.5589
+cap "opamp_1/c_cap_1_2_1/M3" "opamp_0/c_cap_1_2_1/M3" 75.2907
+cap "opamp_0/m27/S" "opamp_0/Vout" 104.017
+cap "opamp_0/c_cap_1_2_1/M3" "opamp_0/m27/S" 1023.59
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_0/Vout" 18.6105
+cap "opamp_1/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_0/Vout" 4.67957
+cap "opamp_1/Vout" "opamp_1/m27/S" 119.65
+cap "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" "opamp_1/Vout" 18.6105
+cap "opamp_1/m27/S" "opamp_1/c_cap_1_2_1/M3" 1150.64
+cap "opamp_1/Vout" "opamp_0/c_cap_1_2_1/M3" 17.58
+cap "opamp_0/c_cap_1_2_1/M3" "opamp_1/c_cap_1_2_1/M3" 75.2907
+cap "opamp_1/Vout" "opamp_0/c_cap_1_2_1/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/c1_n3725_n3200#" 4.67957
+cap "opamp_1/Vout" "opamp_1/c_cap_1_2_1/M3" -4.54747e-13
+cap "opamp_1/m27/G" "opamp_1/m28/G" -9.81139
+cap "opamp_1/m24/B" "opamp_1/Vout" 708.671
+cap "opamp_1/m24/B" "opamp_1/m27/G" 13.7734
+cap "opamp_1/m24/B" "opamp_1/m28/G" 1264.04
+cap "opamp_1/m27/G" "opamp_1/Vout" -5.27994
+cap "opamp_1/m27/G" "opamp_1/m24/B" 0.00255593
+cap "opamp_0/c_cap_1_2_0/sky130_fd_pr__cap_mim_m3_1_FTE6YS_0/m3_n3765_n3240#" "opamp_0/VDD" 43.3903
+cap "opamp_0/m24/B" "opamp_0/m27/G" 0.00533683
+cap "opamp_0/m24/B" "opamp_0/m1_11084_n8402#" -2.84217e-14
+cap "opamp_0/Vout" "opamp_0/m24/B" 191.49
+cap "opamp_0/c_cap_1_2_1/M3" "opamp_0/m24/B" 372.801
+cap "opamp_0/c_cap_1_2_1/M3" "opamp_1/c_cap_1_2_1/M3" 12.438
+cap "opamp_0/m27/S" "opamp_0/c_cap_1_2_1/M3" 282.071
+cap "opamp_0/c_cap_1_2_1/M3" "opamp_1/c_cap_1_2_1/M3" 12.438
+cap "opamp_1/m27/S" "opamp_1/c_cap_1_2_1/M3" 333.572
+cap "opamp_1/c_cap_1_2_1/M3" "opamp_1/m24/B" 321.208
+cap "opamp_1/Vout" "opamp_1/m24/B" 191.323
+cap "opamp_1/m24/B" "opamp_1/m27/G" 0.00535433
+merge "opamp_1/Vref" "opamp_0/Vref" -15213.6 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3364233 -49394 -1243393 -17269 0 0 0 0 0 0 0 0
+merge "opamp_0/Vref" "bandgap_0/Vref"
+merge "bandgap_0/Vref" "Vref"
+merge "opamp_1/m27/D" "opamp_1/Vout" -2089.87 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -37550 -1546 0 0 0 0 0 0 0 0 0 0
+merge "opamp_1/Vout" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1"
+merge "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R1" "R2/sky130_fd_pr__res_high_po_0p35_QC752G_0/R2"
+merge "R2/sky130_fd_pr__res_high_po_0p35_QC752G_0/R2" "m1_14976_412#"
+merge "opamp_1/m28/S" "opamp_1/m23/B" -25459.7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2593862 -110618 0 0 0 0 0 0 0 0 0 0 0 0
+merge "opamp_1/m23/B" "opamp_0/m28/S"
+merge "opamp_0/m28/S" "opamp_0/m23/B"
+merge "opamp_0/m23/B" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Base"
+merge "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Base" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,4]/Base"
+merge "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,4]/Base" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Base"
+merge "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Base" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Base"
+merge "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Base" "opamp_1/b_m17_m18_0/c_m16_0/B"
+merge "opamp_1/b_m17_m18_0/c_m16_0/B" "opamp_1/m25/B"
+merge "opamp_1/m25/B" "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/B"
+merge "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/B" "opamp_0/m25/B"
+merge "opamp_0/m25/B" "opamp_0/b_m17_m18_0/c_m16_0/B"
+merge "opamp_0/b_m17_m18_0/c_m16_0/B" "opamp_0/b_m15_m16_0/c_m16_0/B"
+merge "opamp_0/b_m15_m16_0/c_m16_0/B" "opamp_0/m3_m4/c_m2_0/S"
+merge "opamp_0/m3_m4/c_m2_0/S" "opamp_0/m1_m2/c_m2_0/S"
+merge "opamp_0/m1_m2/c_m2_0/S" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Collector"
+merge "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Collector" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,3]/Collector"
+merge "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,3]/Collector" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Collector"
+merge "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Collector" "opamp_1/GND"
+merge "opamp_1/GND" "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Collector"
+merge "bandgap_0/bandgap_bjts_0/sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Collector" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B"
+merge "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" "R2/sky130_fd_pr__res_high_po_0p35_QC752G_0/B"
+merge "R2/sky130_fd_pr__res_high_po_0p35_QC752G_0/B" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B"
+merge "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/B" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B"
+merge "bandgap_0/sky130_fd_pr__res_high_po_0p35_SXLRQF_1/B" "opamp_0/GND"
+merge "opamp_0/GND" "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B"
+merge "bandgap_0/sky130_fd_pr__res_high_po_0p35_SDNAXJ_0/B" "GND"
+merge "GND" "bandgap_0/bandgap_m3_2/S"
+merge "bandgap_0/bandgap_m3_2/S" "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/B"
+merge "bandgap_0/bandgap_m6_0/sky130_fd_pr__nfet_g5v0d10v5_98BQ98_0/B" "bandgap_0/GND"
+merge "bandgap_0/GND" "li_221_n4143#"
+merge "R4/VSUBS" "R1/VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "R1/VSUBS" "opamp_1/VSUBS"
+merge "opamp_1/VSUBS" "R2/VSUBS"
+merge "R2/VSUBS" "R5/VSUBS"
+merge "R5/VSUBS" "opamp_0/VSUBS"
+merge "opamp_0/VSUBS" "bandgap_0/VSUBS"
+merge "bandgap_0/VSUBS" "VSUBS"
+merge "opamp_1/m24/B" "opamp_1/m27/S" -4333.52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -925966 -17230 0 0 0 0 0 0 0 0 0 0 0 0
+merge "opamp_1/m27/S" "opamp_0/m27/S"
+merge "opamp_0/m27/S" "opamp_0/m24/B"
+merge "opamp_0/m24/B" "opamp_1/m22/B"
+merge "opamp_1/m22/B" "opamp_0/m5_m6/S"
+merge "opamp_0/m5_m6/S" "opamp_0/mr2/S"
+merge "opamp_0/mr2/S" "bandgap_0/sky130_fd_pr__pfet_g5v0d10v5_CEYAGG_2/B"
+merge "bandgap_0/sky130_fd_pr__pfet_g5v0d10v5_CEYAGG_2/B" "VDD"
+merge "VDD" "opamp_1/m27/sky130_fd_pr__pfet_g5v0d10v5_V8LA8L_0/w_n624_n597#"
+merge "opamp_1/m27/sky130_fd_pr__pfet_g5v0d10v5_V8LA8L_0/w_n624_n597#" "opamp_0/VDD"
+merge "opamp_0/VDD" "opamp_0/m22/B"
+merge "opamp_0/m22/B" "li_13016_5014#"
+merge "R4/sky130_fd_pr__res_high_po_0p35_ECMGWT_0/R2" "opamp_1/Vn" -3837.54 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1113803 -16276 -109736 -2670 0 0 0 0 0 0 0 0
+merge "opamp_1/Vn" "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1"
+merge "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" "Rgn"
+merge "R2/sky130_fd_pr__res_high_po_0p35_QC752G_0/R1" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" -2758.15 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -542909 -9908 -20416 -552 0 0 0 0 0 0 0 0
+merge "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "Rgp"
+merge "Rgp" "opamp_0/Vn"
+merge "opamp_0/Vn" "m1_5548_n126#"
+merge "opamp_0/Vp" "Vp" -67.6703 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8736 -380 0 0 0 0 0 0 0 0 0 0
+merge "opamp_0/Vout" "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" -1334.59 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -65452 -1660 0 0 0 0 0 0 0 0 0 0
+merge "R5/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R1" "Vout"
+merge "R1/sky130_fd_pr__res_high_po_0p35_24CX7F_0/R2" "Vmid" -214.363 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -21050 -942 0 0 0 0 0 0 0 0 0 0
+merge "opamp_1/Vp" "Vn" -247.755 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -41494 -1374 -76340 -2886 0 0 0 0 0 0 0 0

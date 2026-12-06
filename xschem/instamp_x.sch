@@ -87,25 +87,25 @@ C {opin.sym} 250 240 0 0 {name=p21 lab=Vref
 C {ipin.sym} -160 -80 2 1 {name=p1 lab=Vmid
 }
 C {sky130_fd_pr/res_high_po_0p35.sym} 210 -160 3 0 {name=R5
-L= 35.43
+L= 35.73
 W = 0.35
 model=res_high_po_0p35
 spiceprefix=X
 mult=1}
 C {sky130_fd_pr/res_high_po_0p35.sym} -90 -80 1 0 {name=R1
-L= 35.43
+L= 35.73
 W = 0.35
 model=res_high_po_0p35
 spiceprefix=X
 mult=1}
 C {sky130_fd_pr/res_high_po_0p35.sym} 200 -30 3 0 {name=R4
-L= 8.54
+L= 8.53
 W = 0.35
 model=res_high_po_0p35
 spiceprefix=X
 mult=1}
 C {sky130_fd_pr/res_high_po_0p35.sym} 110 -90 3 0 {name=R2
-L= 8.62
+L= 8.795
 W = 0.35
 model=res_high_po_0p35
 spiceprefix=X

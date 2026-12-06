@@ -1,7 +1,7 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1795040790
+timestamp 1796515584
 << locali >>
 rect 897 968 995 988
 rect 897 896 916 968
@@ -18,7 +18,7 @@ rect 974 896 980 968
 rect 910 884 980 896
 rect 456 120 604 150
 use sky130_fd_pr__nfet_g5v0d10v5_26NRES  sky130_fd_pr__nfet_g5v0d10v5_26NRES_0
-timestamp 1794802697
+timestamp 1796515584
 transform 0 1 526 -1 0 523
 box -588 -591 588 591
 << labels >>

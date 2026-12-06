@@ -1,7 +1,7 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1795110168
+timestamp 1796515584
 << locali >>
 rect 610 2458 704 2494
 rect 144 2388 182 2422
@@ -65,7 +65,7 @@ rect 666 153 714 622
 rect 497 103 714 153
 rect 666 102 714 103
 use sky130_fd_pr__pfet_g5v0d10v5_UQFRYG  sky130_fd_pr__pfet_g5v0d10v5_UQFRYG_0
-timestamp 1795064228
+timestamp 1796515584
 transform 0 1 397 -1 0 1291
 box -1390 -462 1390 462
 << labels >>

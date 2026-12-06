@@ -1,7 +1,9 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1792530547
+timestamp 1796515584
+<< error_p >>
+rect 75 -756 179 756
 << pwell >>
 rect -201 -882 201 882
 << psubdiff >>

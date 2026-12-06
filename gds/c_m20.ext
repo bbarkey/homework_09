@@ -1,4 +1,4 @@
-timestamp 1795135273
+timestamp 1796515584
 version 8.3
 tech sky130A
 style ngspice()
@@ -14,12 +14,12 @@ node "B" 20 106.959 270 2 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 equiv "B" "S"
 node "G" 13 226.863 376 344 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 56168 948 0 0 0 0 0 0 0 0 0 0 0 0
 substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-cap "D" "G" 16.4885
-cap "B" "G" 13.515
 cap "D" "B" 1.34688
-cap "sky130_fd_pr__nfet_g5v0d10v5_5WKV3F_0/a_n225_n50#" "sky130_fd_pr__nfet_g5v0d10v5_5WKV3F_0/a_n361_n272#" -5.39163
-cap "sky130_fd_pr__nfet_g5v0d10v5_5WKV3F_0/a_n167_n138#" "sky130_fd_pr__nfet_g5v0d10v5_5WKV3F_0/a_n361_n272#" -5.44566
+cap "G" "B" 13.515
+cap "G" "D" 16.4885
 cap "sky130_fd_pr__nfet_g5v0d10v5_5WKV3F_0/a_n167_n138#" "sky130_fd_pr__nfet_g5v0d10v5_5WKV3F_0/a_n225_n50#" -8.47828
+cap "sky130_fd_pr__nfet_g5v0d10v5_5WKV3F_0/a_n167_n138#" "sky130_fd_pr__nfet_g5v0d10v5_5WKV3F_0/a_n361_n272#" -5.44566
+cap "sky130_fd_pr__nfet_g5v0d10v5_5WKV3F_0/a_n361_n272#" "sky130_fd_pr__nfet_g5v0d10v5_5WKV3F_0/a_n225_n50#" -5.39163
 merge "sky130_fd_pr__nfet_g5v0d10v5_5WKV3F_0/a_n361_n272#" "VSUBS" -107.758 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6360 -544 0 0 0 0 0 0 0 0 0 0 0 0
 merge "VSUBS" "sky130_fd_pr__nfet_g5v0d10v5_5WKV3F_0/a_167_n50#"
 merge "sky130_fd_pr__nfet_g5v0d10v5_5WKV3F_0/a_167_n50#" "B"

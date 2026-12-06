@@ -11,22 +11,35 @@ Circuit 1 cell sky130_fd_pr__cap_mim_m3_1 and Circuit 2 cell sky130_fd_pr__cap_m
 Equate elements:  no current cell.
 Device classes sky130_fd_pr__cap_mim_m3_1 and sky130_fd_pr__cap_mim_m3_1 are equivalent.
 
-Removing zero-valued device vsrc from cell simulations/opamp_x.spice (0) makes a better match
+Circuit 1 cell sky130_fd_pr__res_high_po_0p35 and Circuit 2 cell sky130_fd_pr__res_high_po_0p35 are black boxes.
+Equate elements:  no current cell.
+Device classes sky130_fd_pr__res_high_po_0p35 and sky130_fd_pr__res_high_po_0p35 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pnp_05v5_W3p40L3p40 and Circuit 2 cell sky130_fd_pr__pnp_05v5_W3p40L3p40 are black boxes.
+Equate elements:  no current cell.
+Device classes sky130_fd_pr__pnp_05v5_W3p40L3p40 and sky130_fd_pr__pnp_05v5_W3p40L3p40 are equivalent.
+Flattening unmatched subcell opamp_x in circuit simulations/instamp_x.spice (0)(2 instances)
+Flattening unmatched subcell bandgap_x in circuit simulations/instamp_x.spice (0)(1 instance)
+
+Removing zero-valued device vsrc from cell simulations/instamp_x.spice (0) makes a better match
+Removing zero-valued device vsrc from cell simulations/instamp_x.spice (0) makes a better match
 Making another compare attempt.
 
-Class gds/opamp.spice (1):  Merged 124 parallel devices.
+Class gds/inst_amp.spice (1):  Merged 299 parallel devices.
 Subcircuit summary:
-Circuit 1: simulations/opamp_x.spice       |Circuit 2: gds/opamp.spice                 
+Circuit 1: simulations/instamp_x.spice     |Circuit 2: gds/inst_amp.spice              
 -------------------------------------------|-------------------------------------------
-sky130_fd_pr__nfet_g5v0d10v5 (80->18)      |sky130_fd_pr__nfet_g5v0d10v5 (80->18)      
-sky130_fd_pr__pfet_g5v0d10v5 (73->17)      |sky130_fd_pr__pfet_g5v0d10v5 (73->17)      
-sky130_fd_pr__cap_mim_m3_1 (8->2)          |sky130_fd_pr__cap_mim_m3_1 (8->2)          
-Number of devices: 37                      |Number of devices: 37                      
-Number of nets: 27                         |Number of nets: 27                         
+sky130_fd_pr__nfet_g5v0d10v5 (175->51)     |sky130_fd_pr__nfet_g5v0d10v5 (191->51)     
+sky130_fd_pr__pfet_g5v0d10v5 (152->40)     |sky130_fd_pr__pfet_g5v0d10v5 (164->40)     
+sky130_fd_pr__cap_mim_m3_1 (16->4)         |sky130_fd_pr__cap_mim_m3_1 (16->4)         
+sky130_fd_pr__res_high_po_0p35 (8)         |sky130_fd_pr__res_high_po_0p35 (8)         
+sky130_fd_pr__pnp_05v5_W3p40L3p40 (25->2)  |sky130_fd_pr__pnp_05v5_W3p40L3p40 (25->2)  
+Number of devices: 105                     |Number of devices: 105                     
+Number of nets: 71                         |Number of nets: 71                         
 ---------------------------------------------------------------------------------------
 Netlists match uniquely.
 Cells have no pins;  pin matching not needed.
-Device classes simulations/opamp_x.spice and gds/opamp.spice are equivalent.
+Device classes simulations/instamp_x.spice and gds/inst_amp.spice are equivalent.
 
 Final result: Circuits match uniquely.
 .

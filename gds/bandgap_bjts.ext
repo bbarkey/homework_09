@@ -1,4 +1,4 @@
-timestamp 1792531487
+timestamp 1796515584
 version 8.3
 tech sky130A
 style ngspice()
@@ -8,36 +8,36 @@ use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[
 node "m1_100_136#" 0 17009.3 100 136 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 37637052 29284 0 0 0 0 0 0 0 0 0 0
 node "li_62_92#" 1948 39012.7 62 92 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 20886684 113496 0 0 0 0 0 0 0 0 0 0 0 0
 substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-cap "li_62_92#" "m1_100_136#" 71530.2
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Collector" -17.4452
+cap "m1_100_136#" "li_62_92#" 71530.2
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Emitter" -17.4452
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Emitter" -118.963
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Collector" -95.2744
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Emitter" -212.544
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Emitter" -95.2744
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Collector" -212.544
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,3]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,3]/Collector" -52.9849
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Emitter" -231.922
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Emitter" -216.441
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Collector" -231.922
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Collector" -216.441
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Emitter" -189.931
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,2]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Emitter" 25.5399
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Collector" -189.931
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Collector" -298.233
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Emitter" -298.233
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,3]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,3]/Collector" -102.402
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1,0]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Collector" 20.1839
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,2]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1,0]/Emitter" 24.8829
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1,0]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,0]/Collector" -201.961
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1,0]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,2]/Emitter" 24.8829
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,2]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Collector" -30.6952
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,2]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1,1]/Emitter" 124.643
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1,1]/Emitter" 77.1416
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,2]/Emitter" -30.6952
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1,2]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,2]/Emitter" -10.1851
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1,1]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,1]/Collector" 77.1416
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1,2]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Collector" -300.526
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,2]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1,2]/Emitter" -10.1851
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1,3]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,3]/Collector" -95.3833
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,0]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,0]/Emitter" -90.6545
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,0]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,0]/Collector" -213.853
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,1]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,2]/Emitter" -10.1851
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,0]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,0]/Emitter" -213.853
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,2]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,1]/Emitter" -10.1851
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,1]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,1]/Emitter" -206.635
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,3]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,2]/Collector" -365.399
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,3]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,3]/Emitter" -152.283
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[3,0]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[3,0]/Emitter" 120.94
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,3]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,3]/Collector" -152.283
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[3,0]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[3,0]/Collector" 120.94
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[3,0]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[3,0]/Emitter" 53.7633
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[3,1]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[3,1]/Emitter" 60.9252
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[3,1]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[3,1]/Collector" 60.9252
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[3,2]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[3,2]/Collector" -73.4822
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[3,3]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[3,3]/Collector" 16.4092
 merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[4,4]/Base" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[4,3]/Base" -43997.4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -14320284 -318696 0 0 0 0 0 0 0 0 0 0 0 0
@@ -115,16 +115,16 @@ merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1,1]/Emitter" "sky130_fd_pr__rf_pn
 merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1,0]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,1]/Emitter"
 merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,1]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,0]/Emitter"
 merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[2,0]/Emitter" "m1_100_136#"
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1:4,0:4]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:3,0:4]/Collector" 6.59634
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:3,0:4]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1:4,0:4]/Emitter" 20.3702
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:3,0:4]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1:4,0:4]/Base" 2.46186
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:3,0:4]/Base" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1:4,0:4]/Emitter" 2.46186
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:3,0:4]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:3,0:4]/Collector" 6.59634
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:4,0:3]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:4,0:3]/Emitter" 6.59634
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:4,0:3]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:4,1:4]/Base" 2.46186
-cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:4,0:3]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:4,1:4]/Emitter" 6.59634
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1:4,0:4]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:3,0:4]/Collector" 6.59634
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:3,0:4]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1:4,0:4]/Base" 2.46186
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[1:4,0:4]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:3,0:4]/Base" 2.46186
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:4,0:3]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:4,1:4]/Emitter" 20.3702
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:4,0:3]/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:4,1:4]/Base" 2.46186
 cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:4,0:3]/Base" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:4,1:4]/Emitter" 2.46186
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:4,0:3]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:4,0:3]/Emitter" 6.59634
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:4,0:3]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:4,1:4]/Emitter" 6.59634
 merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:4,1:4]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0:4,0:3]/Collector" -524.216 0 0 0 0 0 0 0 0 0 0 0 -2576 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2576 0 0 0 0 0 0 0 0 0 0 0 0
 merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[3,2]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[3,1]/Collector" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[3,1]/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0[0,2]/Collector"

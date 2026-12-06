@@ -1,13 +1,13 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1796316934
+timestamp 1796515584
 << metal3 >>
 rect 3060 -3970 3432 -3684
 << metal4 >>
 rect -4080 -3654 -3780 -3424
 use sky130_fd_pr__cap_mim_m3_1_FTE6YS  sky130_fd_pr__cap_mim_m3_1_FTE6YS_0
-timestamp 1796316934
+timestamp 1796515584
 transform 1 0 -333 0 1 -160
 box -3765 -3810 3765 3400
 << labels >>

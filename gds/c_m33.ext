@@ -1,4 +1,4 @@
-timestamp 1795222465
+timestamp 1796515584
 version 8.3
 tech sky130A
 style ngspice()
@@ -15,24 +15,24 @@ node "B" 75 68.5997 12 536 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
 node "G" 1931 1713.59 130 144 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 309196 13750 7168 368 0 0 0 0 0 0 0 0 0 0
 node "D" 134 98.0517 702 928 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 10752 736 0 0 0 0 0 0 0 0 0 0 0 0
 substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-cap "m1_66_273#" "B" 18.61
-cap "D" "G" 61.2
-cap "S" "m1_66_273#" 9.20555
 cap "B" "G" 21.3941
-cap "m1_66_273#" "G" 266.493
+cap "S" "m1_66_273#" 9.20555
 cap "S" "G" 191.494
-cap "D" "m1_66_273#" 1.28051
-cap "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_366_n500#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_n560_n722#" -12.7751
-cap "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_266_n588#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_208_n500#" 833.973
-cap "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_208_n500#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_n560_n722#" 47.4908
-cap "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_208_n500#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_366_n500#" -493.98
-cap "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_266_n588#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_n560_n722#" 69.7887
+cap "m1_66_273#" "G" 266.493
+cap "m1_66_273#" "D" 1.28051
+cap "D" "G" 61.2
+cap "B" "m1_66_273#" 18.61
 cap "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_266_n588#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_366_n500#" 880.567
+cap "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_366_n500#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_208_n500#" -493.98
+cap "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_266_n588#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_208_n500#" 833.973
+cap "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_366_n500#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_n560_n722#" -12.7751
+cap "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_266_n588#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_n560_n722#" 69.7887
+cap "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_n560_n722#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_208_n500#" 47.4908
 cap "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_366_n500#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_n560_n722#" 99.2059
-cap "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_366_n500#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_208_n500#" 6.29063
 cap "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_266_n588#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_n560_n722#" 9.83913
-cap "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_366_n500#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_266_n588#" 29.2754
 cap "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_208_n500#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_n560_n722#" -7.55346
+cap "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_366_n500#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_266_n588#" 29.2754
+cap "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_208_n500#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_366_n500#" 6.29063
 merge "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_n560_n722#" "VSUBS" -111.183 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6732 -464 0 0 0 0 0 0 0 0 0 0 0 0
 merge "VSUBS" "B"
 merge "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_366_n500#" "sky130_fd_pr__nfet_g5v0d10v5_CMNTPV_0/a_50_n500#" -159.327 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8448 -648 0 0 0 0 0 0 0 0 0 0

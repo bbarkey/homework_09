@@ -1,6 +1,6 @@
 magic
 tech sky130A
-timestamp 1792531487
+timestamp 1796515584
 << locali >>
 rect 31 3149 3213 3212
 rect 31 2694 90 3149
@@ -78,9 +78,9 @@ rect 50 1903 3173 3176
 rect 50 1360 1338 1903
 rect 1885 1360 3173 1903
 rect 50 68 3173 1360
-use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40  sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0 $PDKPATH/libs.ref/sky130_fd_pr/mag
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40  sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0 ~/.ciel/sky130A/libs.ref/sky130_fd_pr/mag
 array 0 4 644 0 4 644
-timestamp 1787844598
+timestamp 1796515584
 transform 1 0 -10 0 1 10
 box 0 0 670 670
 << end >>

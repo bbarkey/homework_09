@@ -1,7 +1,9 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1792624888
+timestamp 1796515584
+<< error_s >>
+rect 4116 -476 5628 -372
 << pwell >>
 rect -2129 961 -1 2275
 << locali >>
@@ -236,71 +238,71 @@ rect 3698 -626 3712 -426
 rect 3912 -626 3922 -426
 rect 3698 -636 3922 -626
 use bandgap_bjts  bandgap_bjts_0
-timestamp 1792531487
+timestamp 1796515584
 transform 1 0 6288 0 1 -1312
 box -20 20 6472 6512
 use bandgap_m1  bandgap_m1_0
-timestamp 1792535922
+timestamp 1796515584
 transform 0 -1 2081 1 0 691
 box -95 -89 1653 1305
 use bandgap_m1  bandgap_m1_1
-timestamp 1792535922
+timestamp 1796515584
 transform 0 1 2069 1 0 691
 box -95 -89 1653 1305
 use bandgap_m3  bandgap_m3_0
-timestamp 1792536009
+timestamp 1796515584
 transform 0 -1 3253 1 0 -1243
 box -65 -65 1627 1251
 use bandgap_m3  bandgap_m3_1
-timestamp 1792536009
+timestamp 1796515584
 transform 0 1 881 1 0 -1243
 box -65 -65 1627 1251
 use bandgap_m3  bandgap_m3_2
-timestamp 1792536009
+timestamp 1796515584
 transform 0 1 -1249 1 0 -1155
 box -65 -65 1627 1251
 use bandgap_m3  bandgap_m3_3
-timestamp 1792536009
+timestamp 1796515584
 transform 0 1 -1251 1 0 649
 box -65 -65 1627 1251
 use bandgap_m6  bandgap_m6_0
-timestamp 1792283412
+timestamp 1796515584
 transform 1 0 -6313 0 1 1355
 box -73 -57 1443 603
 use bandgap_m7  bandgap_m7_0
-timestamp 1792278299
+timestamp 1796515584
 transform 1 0 -4049 0 1 -1063
 box -61 -63 2399 3415
 use bandgap_m12  bandgap_m12_0
-timestamp 1792536062
+timestamp 1796515584
 transform 0 -1 4790 -1 0 3600
 box -704 -332 544 1062
 use sky130_fd_pr__pfet_g5v0d10v5_CEYAGG  sky130_fd_pr__pfet_g5v0d10v5_CEYAGG_0
-timestamp 1792276746
+timestamp 1796515584
 transform 0 -1 2112 1 0 3591
 box -358 -397 358 397
 use sky130_fd_pr__pfet_g5v0d10v5_CEYAGG  sky130_fd_pr__pfet_g5v0d10v5_CEYAGG_1
-timestamp 1792276746
+timestamp 1796515584
 transform 0 -1 -545 1 0 3598
 box -358 -397 358 397
 use sky130_fd_pr__pfet_g5v0d10v5_CEYAGG  sky130_fd_pr__pfet_g5v0d10v5_CEYAGG_2
-timestamp 1792276746
+timestamp 1796515584
 transform 0 -1 -5381 1 0 3630
 box -358 -397 358 397
 use sky130_fd_pr__res_high_po_0p35_GW97JQ  sky130_fd_pr__res_high_po_0p35_GW97JQ_0
-timestamp 1792530424
+timestamp 1796515584
 transform 1 0 -5459 0 1 -82
 box -699 -886 699 886
 use sky130_fd_pr__res_high_po_0p35_SDNAXJ  sky130_fd_pr__res_high_po_0p35_SDNAXJ_0
-timestamp 1792530547
+timestamp 1796515584
 transform 0 1 4872 -1 0 -551
 box -201 -882 201 882
 use sky130_fd_pr__res_high_po_0p35_SXLRQF  sky130_fd_pr__res_high_po_0p35_SXLRQF_0
-timestamp 1792530424
+timestamp 1796515584
 transform 1 0 4595 0 1 1346
 box -367 -1006 367 1006
 use sky130_fd_pr__res_high_po_0p35_SXLRQF  sky130_fd_pr__res_high_po_0p35_SXLRQF_1
-timestamp 1792530424
+timestamp 1796515584
 transform 1 0 5223 0 1 1346
 box -367 -1006 367 1006
 << labels >>
