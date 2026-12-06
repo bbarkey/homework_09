@@ -1,5 +1,6 @@
 * NGSPICE file created from inst_amp.ext - technology: sky130A
 
+.subckt inst_amp Vmid Vn Vp Vref VDD GND Vout Rgp Rgn
 X0 Vmid Rgn GND sky130_fd_pr__res_high_po_0p35 l=35.73
 X1 opamp_1/Vout Rgp GND sky130_fd_pr__res_high_po_0p35 l=8.795
 X2 Rgn opamp_1/Vout GND sky130_fd_pr__res_high_po_0p35 l=8.53
@@ -89,12 +90,12 @@ X85 opamp_0/m26/G opamp_0/m25/G opamp_0/m25/G GND sky130_fd_pr__nfet_g5v0d10v5 a
 X86 opamp_0/m26/G opamp_0/m25/G opamp_0/m25/G GND sky130_fd_pr__nfet_g5v0d10v5 ad=1.015 pd=7.29 as=1.015 ps=7.29 w=7 l=0.5
 X87 opamp_0/m25/G opamp_0/m25/G opamp_0/m26/G GND sky130_fd_pr__nfet_g5v0d10v5 ad=1.015 pd=7.29 as=1.015 ps=7.29 w=7 l=0.5
 X88 opamp_0/m25/G opamp_0/m25/G opamp_0/m26/G GND sky130_fd_pr__nfet_g5v0d10v5 ad=1.015 pd=7.29 as=1.015 ps=7.29 w=7 l=0.5
-X89 opamp_0/m27/G opamp_0/m14/G opamp_0/m14/S VDD sky130_fd_pr__pfet_g5v0d10v5 ad=12.3975 pd=90.14 as=0 ps=0 w=5 l=0.5
+X89 opamp_0/m27/G opamp_0/m14/G opamp_0/m14/S VDD sky130_fd_pr__pfet_g5v0d10v5 ad=12.3975 pd=90.13999 as=0 ps=0 w=5 l=0.5
 X90 opamp_0/m27/G opamp_0/m14/G opamp_0/m14/S VDD sky130_fd_pr__pfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=5 l=0.5
 X91 opamp_0/m14/S opamp_0/m14/G opamp_0/m27/G VDD sky130_fd_pr__pfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=5 l=0.5
 X92 opamp_0/m14/S opamp_0/m14/G opamp_0/m27/G VDD sky130_fd_pr__pfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=5 l=0.5
 X93 opamp_0/m14/S opamp_0/m14/G opamp_0/m27/G VDD sky130_fd_pr__pfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=5 l=0.5
-X94 opamp_0/m28/G opamp_0/mr3/D opamp_0/m9_m10/D GND sky130_fd_pr__nfet_g5v0d10v5 ad=12.3975 pd=90.14 as=4.64 ps=34.32 w=5 l=0.5
+X94 opamp_0/m28/G opamp_0/mr3/D opamp_0/m9_m10/D GND sky130_fd_pr__nfet_g5v0d10v5 ad=12.3975 pd=90.13999 as=4.64 ps=34.32 w=5 l=0.5
 X95 opamp_0/m28/G opamp_0/mr3/D opamp_0/m9_m10/D GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=5 l=0.5
 X96 opamp_0/m9_m10/D opamp_0/mr3/D opamp_0/m28/G GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=5 l=0.5
 X97 opamp_0/m9_m10/D opamp_0/mr3/D opamp_0/m28/G GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=5 l=0.5
@@ -215,7 +216,7 @@ X211 VDD opamp_1/m14/G opamp_1/m12/S VDD sky130_fd_pr__pfet_g5v0d10v5 ad=0 pd=0 
 X212 opamp_1/m12/S opamp_1/m14/G VDD VDD sky130_fd_pr__pfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=2 l=0.5
 X213 opamp_1/m12/S opamp_1/m14/G VDD VDD sky130_fd_pr__pfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=2 l=0.5
 X214 opamp_1/m12/S opamp_1/m14/G VDD VDD sky130_fd_pr__pfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=2 l=0.5
-X215 opamp_1/m28/G opamp_1/m25/G opamp_1/m27/G GND sky130_fd_pr__nfet_g5v0d10v5 ad=12.3975 pd=90.14 as=8.0475 ps=58.4 w=5.55 l=0.5
+X215 opamp_1/m28/G opamp_1/m25/G opamp_1/m27/G GND sky130_fd_pr__nfet_g5v0d10v5 ad=12.3975 pd=90.13999 as=8.0475 ps=58.4 w=5.55 l=0.5
 X216 opamp_1/m28/G opamp_1/m25/G opamp_1/m27/G GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=5.55 l=0.5
 X217 opamp_1/m28/G opamp_1/m25/G opamp_1/m27/G GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=5.55 l=0.5
 X218 opamp_1/m27/G opamp_1/m25/G opamp_1/m28/G GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=5.55 l=0.5
@@ -250,7 +251,7 @@ X246 opamp_1/m26/G opamp_1/m25/G opamp_1/m25/G GND sky130_fd_pr__nfet_g5v0d10v5 
 X247 opamp_1/m26/G opamp_1/m25/G opamp_1/m25/G GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=7 l=0.5
 X248 opamp_1/m25/G opamp_1/m25/G opamp_1/m26/G GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=7 l=0.5
 X249 opamp_1/m25/G opamp_1/m25/G opamp_1/m26/G GND sky130_fd_pr__nfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=7 l=0.5
-X250 opamp_1/m27/G opamp_1/m14/G opamp_1/m14/S VDD sky130_fd_pr__pfet_g5v0d10v5 ad=12.3975 pd=90.14 as=0 ps=0 w=5 l=0.5
+X250 opamp_1/m27/G opamp_1/m14/G opamp_1/m14/S VDD sky130_fd_pr__pfet_g5v0d10v5 ad=12.3975 pd=90.13999 as=0 ps=0 w=5 l=0.5
 X251 opamp_1/m27/G opamp_1/m14/G opamp_1/m14/S VDD sky130_fd_pr__pfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=5 l=0.5
 X252 opamp_1/m14/S opamp_1/m14/G opamp_1/m27/G VDD sky130_fd_pr__pfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=5 l=0.5
 X253 opamp_1/m14/S opamp_1/m14/G opamp_1/m27/G VDD sky130_fd_pr__pfet_g5v0d10v5 ad=0 pd=0 as=0 ps=0 w=5 l=0.5
@@ -404,3 +405,365 @@ X400 VDD bandgap_0/Vg12 Vref VDD sky130_fd_pr__pfet_g5v0d10v5 ad=0.58 pd=4.29 as
 X401 Vref bandgap_0/Vg1 GND sky130_fd_pr__res_high_po_0p35 l=21.3
 X402 VDD bandgap_0/Vg5 bandgap_0/Vg5 VDD sky130_fd_pr__pfet_g5v0d10v5 ad=0 pd=0 as=0.29 ps=2.58 w=1 l=1
 X403 Vref bandgap_0/Vg2 GND sky130_fd_pr__res_high_po_0p35 l=21.3
+C0 opamp_0/m12/S Rgp 2.55596f
+C1 opamp_1/m25/G opamp_1/m28/G 8.40381f
+C2 opamp_0/m27/G opamp_0/mr3/D 0.34825f
+C3 Rgp opamp_1/Vout 0.15825f
+C4 opamp_1/m22/S opamp_1/m28/G 1.62064f
+C5 opamp_1/m9_m10/D opamp_1/m9_m10/D10 0.296f
+C6 VDD opamp_0/m22/G 7.91348f
+C7 Vref Rgn 1.25679f
+C8 bandgap_0/Ve1 bandgap_0/Vg2 3.93521f
+C9 VDD opamp_0/m28/G 11.66821f
+C10 opamp_1/m27/G Rgn 0.17933f
+C11 opamp_0/m25/G opamp_0/m28/G 8.40403f
+C12 opamp_1/m9_m10/D opamp_1/mr3/D 2.54977f
+C13 opamp_1/m14/S VDD 5.0425f
+C14 bandgap_0/bandgap_m7_0/li_79_1462# bandgap_0/Vg12 0.1041f
+C15 opamp_1/m9_m10/S Rgn 2.69032f
+C16 opamp_1/m26/G opamp_1/m28/G 4.84769f
+C17 opamp_1/m28/G opamp_1/m9_m10/D10 0.43368f
+C18 Vref opamp_1/Vout 1.4569f
+C19 opamp_1/m27/G opamp_1/Vout 87.79634f
+C20 bandgap_0/Vg2 bandgap_0/Vg1 1.60818f
+C21 opamp_0/m24/G opamp_0/mr3/D 1.34788f
+C22 opamp_1/m9_m10/D opamp_1/m22/G 0.22995f
+C23 opamp_1/m28/G opamp_1/mr3/D 2.73899f
+C24 opamp_1/m9_m10/S opamp_1/Vout 0.91657f
+C25 opamp_1/m12/S opamp_1/m9_m10/S 0.21905f
+C26 opamp_1/m9_m10/D opamp_1/m14/G 0.28461f
+C27 Vref bandgap_0/Vg2 0.74554f
+C28 Vmid opamp_1/m28/G 0.10714f
+C29 opamp_1/m7_m8/D opamp_1/Vout 0.39351f
+C30 opamp_1/m22/G opamp_1/m28/G 8.97477f
+C31 opamp_0/m14/G opamp_0/m9_m10/D 0.28461f
+C32 Vout opamp_0/mr3/D 6.3749f
+C33 bandgap_0/Vg3 bandgap_0/Vg1 0.63052f
+C34 opamp_0/m9_m10/D Vp 2.96434f
+C35 opamp_1/m25/G opamp_1/Vout 0.4493f
+C36 opamp_0/m14/G Vp 0.19923f
+C37 opamp_1/m14/G opamp_1/m28/G 0.16182f
+C38 opamp_1/m22/S opamp_1/Vout 0.30866f
+C39 Rgp opamp_0/m9_m10/D 0.37392f
+C40 Rgn opamp_1/m9_m10/D10 3.00421f
+C41 Rgp opamp_0/m14/G 0.56108f
+C42 opamp_0/m12/S opamp_0/m24/G 0.27737f
+C43 Rgp Vp 0.15572f
+C44 opamp_1/m33_m30/m30/S opamp_1/mr3/D 1.03685f
+C45 opamp_0/m14/S opamp_0/m12/S 0.1007f
+C46 opamp_1/m9_m10/D VDD 1.55737f
+C47 Vn opamp_1/m9_m10/S 2.7105f
+C48 opamp_0/m22/G opamp_0/m28/G 8.97477f
+C49 opamp_0/m31_m32/c_m32_0/D Vp 0.18624f
+C50 opamp_1/m5_m6/D opamp_1/Vout 0.46845f
+C51 bandgap_0/Vg12 VDD 6.77966f
+C52 Rgn opamp_1/mr3/D 0.39207f
+C53 opamp_0/m33_m30/m30/S opamp_0/mr3/D 1.03685f
+C54 opamp_1/m27/G opamp_1/m24/G 0.3155f
+C55 opamp_1/m9_m10/D10 opamp_1/Vout 1.85177f
+C56 opamp_1/m26/G opamp_1/Vout 0.13202f
+C57 bandgap_0/Vg12 bandgap_0/bandgap_m7_0/li_2206_1780# 0.10363f
+C58 Vout opamp_0/m12/S 2.78504f
+C59 VDD opamp_1/m28/G 11.67046f
+C60 bandgap_0/bandgap_m3_3/S bandgap_0/Vg10 1.59368f
+C61 Vout opamp_1/Vout 0.23988f
+C62 opamp_1/m33_m30/m30/S opamp_1/m14/G 0.32147f
+C63 opamp_1/m9_m10/S opamp_1/m24/G 1.06331f
+C64 Vref bandgap_0/Ve1 3.61554f
+C65 opamp_0/m9_m10/D10 opamp_0/mr3/D 2.55359f
+C66 bandgap_0/Vg12 bandgap_0/bandgap_m7_0/li_76_2734# 0.10264f
+C67 opamp_0/m22/S opamp_0/m24/G 0.76302f
+C68 opamp_0/m27/G opamp_0/m9_m10/D 0.2202f
+C69 opamp_1/mr3/D opamp_1/Vout 6.37493f
+C70 opamp_0/m27/G opamp_0/m14/G 2.30617f
+C71 Rgp Vref 1.69279f
+C72 Rgn opamp_1/m14/G 0.56108f
+C73 opamp_1/m7_m8/D opamp_1/m24/G 1.49957f
+C74 opamp_1/mr3/G opamp_1/Vout 0.2475f
+C75 Vref bandgap_0/Vg5 0.53233f
+C76 Rgp opamp_0/m27/G 0.17239f
+C77 opamp_0/m12/S opamp_0/m33_m30/m30/S 0.74146f
+C78 opamp_1/m31_m32/c_m32_0/D opamp_1/mr3/D 1.15858f
+C79 opamp_1/m24/G opamp_1/m22/S 0.76302f
+C80 opamp_1/m1_m2/c_m1_0/S opamp_1/Vout 0.87331f
+C81 opamp_0/m3_m4/c_m1_0/S opamp_0/m24/G 0.12733f
+C82 Vref bandgap_0/Vg1 0.24813f
+C83 opamp_1/m22/G opamp_1/Vout 0.18886f
+C84 VDD opamp_0/mr3/D 0.2613f
+C85 Rgp opamp_0/m26/G 0.10364f
+C86 Vout opamp_0/m22/S 0.30866f
+C87 opamp_1/m14/G opamp_1/Vout 4.27161f
+C88 opamp_1/m12/S opamp_1/m14/G 5.03216f
+C89 opamp_0/m12/S opamp_0/m9_m10/S 0.21905f
+C90 Vn opamp_1/mr3/D 0.34712f
+C91 VDD Rgn 1.36534f
+C92 opamp_1/m5_m6/D opamp_1/m24/G 1.69636f
+C93 Vref opamp_1/m27/G 0.17174f
+C94 opamp_0/m27/G Vref 0.18887f
+C95 Vout opamp_0/m3_m4/c_m1_0/S 0.70755f
+C96 opamp_1/m3_m4/c_m1_0/S opamp_1/Vout 0.70755f
+C97 opamp_0/m14/G opamp_0/m24/G 0.46338f
+C98 opamp_0/m14/S opamp_0/m9_m10/D 0.50558f
+C99 opamp_0/m14/S opamp_0/m14/G 3.72585f
+C100 opamp_0/mr3/G Vref 0.10661f
+C101 opamp_0/m14/S Vp 2.58802f
+C102 opamp_1/m14/S opamp_1/m9_m10/D 0.50558f
+C103 opamp_0/m12/S VDD 2.39123f
+C104 opamp_1/m9_m10/S opamp_1/m27/G 0.15027f
+C105 bandgap_0/Vg12 bandgap_0/bandgap_m7_0/li_2204_2416# 0.11308f
+C106 VDD opamp_1/Vout 15.85361f
+C107 opamp_1/m12/S VDD 2.39123f
+C108 opamp_1/m24/G opamp_1/mr3/D 1.34788f
+C109 Vn opamp_1/m14/G 0.19923f
+C110 opamp_1/m28/G opamp_0/m28/G 0.75821f
+C111 Vout opamp_0/m9_m10/D 0.98501f
+C112 Vout opamp_0/m14/G 4.27161f
+C113 Vout Vp 2.68963f
+C114 opamp_1/m14/S opamp_1/m28/G 0.86986f
+C115 Vout Rgp 3.23321f
+C116 opamp_1/m25/G opamp_1/m27/G 4.68194f
+C117 opamp_1/m7_m8/D opamp_1/m9_m10/S 0.19662f
+C118 opamp_1/m24/G opamp_1/m14/G 0.46338f
+C119 bandgap_0/Vg3 bandgap_0/Vg10 1.54041f
+C120 Vout opamp_0/m31_m32/c_m32_0/D 0.44426f
+C121 VDD opamp_0/m22/S 7.18601f
+C122 bandgap_0/bandgap_m1_1/S bandgap_0/Vg2 3.59766f
+C123 opamp_0/mr3/D opamp_0/m22/G 0.40482f
+C124 opamp_0/m27/G opamp_0/m24/G 0.3155f
+C125 Vn VDD 1.63939f
+C126 opamp_0/mr3/D opamp_0/m28/G 2.73899f
+C127 opamp_0/m14/S opamp_0/m27/G 1.2616f
+C128 opamp_0/m33_m30/m30/S opamp_0/m14/G 0.32147f
+C129 opamp_0/m24/G opamp_0/m7_m8/D 1.49957f
+C130 opamp_0/m33_m30/m30/S Vp 2.41088f
+C131 opamp_1/m3_m4/c_m1_0/S opamp_1/m24/G 0.12733f
+C132 Vout opamp_0/m1_m2/c_m1_0/S 0.87331f
+C133 Rgp opamp_0/m33_m30/m30/S 2.23928f
+C134 opamp_1/m27/G opamp_1/m9_m10/D10 0.18674f
+C135 Vout Vref 1.63809f
+C136 opamp_0/m9_m10/D10 opamp_0/m9_m10/D 0.296f
+C137 opamp_1/m33_m30/m30/S opamp_1/m14/S 0.74285f
+C138 opamp_0/m9_m10/D10 opamp_0/m14/G 0.96985f
+C139 opamp_0/m9_m10/D opamp_0/m9_m10/S 1.33975f
+C140 opamp_0/m14/G opamp_0/m9_m10/S 0.25134f
+C141 opamp_0/m31_m32/c_m32_0/D opamp_0/m33_m30/m30/S 0.19918f
+C142 Vp opamp_0/m9_m10/S 2.7105f
+C143 Vout opamp_0/m27/G 87.79634f
+C144 VDD opamp_1/m24/G 11.42125f
+C145 opamp_1/m9_m10/S opamp_1/m9_m10/D10 1.01333f
+C146 bandgap_0/bandgap_m1_1/S bandgap_0/Vg3 1.95243f
+C147 Vout opamp_0/m7_m8/D 0.39351f
+C148 opamp_0/m9_m10/D10 Rgp 3.00421f
+C149 Rgp opamp_0/m9_m10/S 2.69032f
+C150 Vref opamp_1/mr3/G 0.10661f
+C151 Vout opamp_0/mr3/G 0.2475f
+C152 opamp_1/m27/G opamp_1/mr3/D 0.34825f
+C153 Vout opamp_0/m26/G 0.13202f
+C154 bandgap_0/bandgap_m7_0/li_2203_508# bandgap_0/Vg12 0.10404f
+C155 opamp_1/Vout opamp_0/m28/G 0.22416f
+C156 opamp_1/m9_m10/D opamp_1/m28/G 1.08362f
+C157 VDD opamp_0/m9_m10/D 1.55737f
+C158 Vref bandgap_0/Vs5 0.49108f
+C159 VDD opamp_0/m14/G 10.15441f
+C160 opamp_0/m14/S opamp_0/m24/G 0.19369f
+C161 bandgap_0/Vg10 bandgap_0/Vg1 2.24789f
+C162 VDD Vp 1.63939f
+C163 opamp_1/m25/G opamp_1/m26/G 11.376f
+C164 opamp_1/m27/G opamp_1/m22/G 4.86762f
+C165 opamp_1/m14/S opamp_1/Vout 2.22564f
+C166 opamp_1/m12/S opamp_1/m14/S 0.1007f
+C167 Rgp VDD 1.36534f
+C168 opamp_1/m27/G opamp_1/m14/G 2.30617f
+C169 VDD bandgap_0/Vg5 8.96047f
+C170 bandgap_0/Vg12 bandgap_0/bandgap_m7_0/li_79_826# 0.1041f
+C171 opamp_0/m9_m10/D10 opamp_0/m27/G 0.18674f
+C172 Vout opamp_0/m24/G 4.18404f
+C173 opamp_1/m9_m10/S opamp_1/m14/G 0.25134f
+C174 opamp_0/m27/G opamp_0/m9_m10/S 0.15027f
+C175 opamp_0/m22/S opamp_0/m22/G 2.50278f
+C176 bandgap_0/bandgap_m1_1/S bandgap_0/Vg5 0.13792f
+C177 Vout opamp_0/m14/S 2.22564f
+C178 opamp_0/m22/S opamp_0/m28/G 1.62064f
+C179 opamp_0/m7_m8/D opamp_0/m9_m10/S 0.19662f
+C180 bandgap_0/bandgap_m7_0/li_2206_1144# bandgap_0/Vg12 0.10263f
+C181 bandgap_0/Vg12 bandgap_0/bandgap_m3_3/S 0.65561f
+C182 bandgap_0/bandgap_m1_1/S bandgap_0/Vg1 4.45848f
+C183 Vref VDD 4.20228f
+C184 opamp_1/m22/G opamp_1/m22/S 2.50278f
+C185 Vn opamp_1/m14/S 2.58802f
+C186 opamp_1/m9_m10/D Rgn 0.37364f
+C187 VDD opamp_1/m27/G 11.20712f
+C188 bandgap_0/Vg3 opamp_0/m28/G 0.12158f
+C189 opamp_0/m27/G VDD 11.50098f
+C190 opamp_1/mr3/D opamp_1/m9_m10/D10 2.55359f
+C191 Vref bandgap_0/bandgap_m1_1/S 0.83253f
+C192 opamp_0/m27/G opamp_0/m25/G 4.68194f
+C193 VDD opamp_0/m7_m8/D 0.81223f
+C194 opamp_0/m14/S opamp_0/m33_m30/m30/S 0.74285f
+C195 opamp_0/mr3/G VDD 1.20251f
+C196 VDD opamp_1/m9_m10/S 2.34681f
+C197 opamp_0/m25/G opamp_0/m26/G 11.376f
+C198 Rgn opamp_1/m28/G 1.03609f
+C199 opamp_1/m12/S opamp_1/m9_m10/D 0.28136f
+C200 opamp_1/m9_m10/D opamp_1/Vout 0.98501f
+C201 opamp_0/m24/G opamp_0/m9_m10/S 1.06331f
+C202 opamp_1/m14/S opamp_1/m24/G 0.19369f
+C203 opamp_0/m9_m10/D10 opamp_0/m14/S 0.16965f
+C204 opamp_0/m9_m10/D opamp_0/m22/G 0.22995f
+C205 opamp_1/m22/G opamp_1/m9_m10/D10 0.24156f
+C206 bandgap_0/bandgap_m7_0/li_79_190# bandgap_0/Vg12 0.1041f
+C207 opamp_1/m7_m8/D VDD 0.81223f
+C208 opamp_0/m14/S opamp_0/m9_m10/S 0.26483f
+C209 opamp_0/m9_m10/D opamp_0/m28/G 1.08362f
+C210 Vout opamp_0/m33_m30/m30/S 1.55131f
+C211 opamp_0/m14/G opamp_0/m28/G 0.16182f
+C212 opamp_1/m14/G opamp_1/m9_m10/D10 0.96985f
+C213 opamp_1/m25/G VDD 1.01318f
+C214 VDD opamp_1/m22/S 7.18601f
+C215 opamp_1/m1_m2/c_m1_0/S opamp_1/mr3/D 1.75321f
+C216 Rgp opamp_0/m28/G 0.78493f
+C217 opamp_1/m22/G opamp_1/mr3/D 0.40482f
+C218 opamp_1/m28/G opamp_1/Vout 91.51157f
+C219 Vout opamp_0/m9_m10/D10 1.85177f
+C220 VDD opamp_0/m24/G 11.42125f
+C221 Vout opamp_0/m9_m10/S 0.91657f
+C222 opamp_1/m14/G opamp_1/mr3/D 2.10544f
+C223 opamp_0/m14/S VDD 5.0425f
+C224 Vn opamp_1/m9_m10/D 2.96434f
+C225 opamp_1/m33_m30/m30/S Rgn 2.23928f
+C226 bandgap_0/Vg12 bandgap_0/bandgap_m7_0/li_79_2096# 0.10431f
+C227 VDD opamp_1/m5_m6/D 0.81782f
+C228 opamp_0/m24/G opamp_0/m5_m6/D 1.69636f
+C229 VDD opamp_1/m9_m10/D10 1.22176f
+C230 opamp_1/m3_m4/c_m1_0/S opamp_1/mr3/D 1.84688f
+C231 Vref opamp_0/m28/G 0.15098f
+C232 Vout VDD 16.49947f
+C233 opamp_0/m27/G opamp_0/m22/G 4.86762f
+C234 Vout opamp_0/m25/G 0.44938f
+C235 opamp_0/m27/G opamp_0/m28/G 6.76292f
+C236 opamp_1/m33_m30/m30/S opamp_1/m12/S 0.74146f
+C237 opamp_1/m33_m30/m30/S opamp_1/Vout 1.55131f
+C238 VDD opamp_1/mr3/D 0.25824f
+C239 opamp_1/mr3/G VDD 1.1918f
+C240 Vout opamp_0/m5_m6/D 0.46845f
+C241 opamp_1/m14/S opamp_1/m27/G 1.2616f
+C242 opamp_0/m26/G opamp_0/m28/G 4.84769f
+C243 opamp_0/m9_m10/D10 opamp_0/m9_m10/S 1.01333f
+C244 opamp_1/m12/S Rgn 2.55596f
+C245 Rgn opamp_1/Vout 3.53869f
+C246 opamp_1/m33_m30/m30/S opamp_1/m31_m32/c_m32_0/D 0.19918f
+C247 opamp_1/m14/S opamp_1/m9_m10/S 0.26483f
+C248 VDD opamp_1/m22/G 7.91348f
+C249 opamp_1/m24/G opamp_1/m28/G 0.94546f
+C250 VDD opamp_1/m14/G 10.15441f
+C251 opamp_1/m33_m30/m30/S Vn 2.41088f
+C252 opamp_0/m9_m10/D10 VDD 1.22176f
+C253 opamp_1/m12/S opamp_1/Vout 2.78504f
+C254 VDD opamp_0/m9_m10/S 2.34681f
+C255 bandgap_0/Ve1 opamp_1/m28/G 0.13517f
+C256 opamp_0/m24/G opamp_0/m28/G 0.94546f
+C257 opamp_0/m14/S opamp_0/m28/G 0.86986f
+C258 bandgap_0/bandgap_m1_1/S bandgap_0/Vg10 2.00801f
+C259 bandgap_0/Vg12 bandgap_0/Vg5 0.51532f
+C260 opamp_0/m3_m4/c_m1_0/S opamp_0/mr3/D 1.84688f
+C261 Vn Rgn 0.15572f
+C262 opamp_1/m31_m32/c_m32_0/D opamp_1/Vout 0.44426f
+C263 Vout opamp_0/m22/G 0.18886f
+C264 VDD opamp_0/m25/G 1.01318f
+C265 Vout opamp_0/m28/G 90.84188f
+C266 opamp_1/m9_m10/D opamp_1/m27/G 0.2202f
+C267 opamp_1/m12/S Vn 0.12241f
+C268 Vn opamp_1/Vout 2.68983f
+C269 bandgap_0/bandgap_m1_1/S VDD 0.71168f
+C270 opamp_1/m14/S opamp_1/m9_m10/D10 0.16965f
+C271 Vref bandgap_0/Vg12 4.03823f
+C272 opamp_0/m9_m10/D opamp_0/mr3/D 2.54977f
+C273 opamp_0/m14/G opamp_0/mr3/D 2.10544f
+C274 VDD opamp_0/m5_m6/D 0.81782f
+C275 Vp opamp_0/mr3/D 0.34708f
+C276 opamp_1/m9_m10/D opamp_1/m9_m10/S 1.33975f
+C277 Vref opamp_1/m28/G 0.15004f
+C278 Vn opamp_1/m31_m32/c_m32_0/D 0.18624f
+C279 Rgp opamp_0/mr3/D 0.39007f
+C280 opamp_1/m27/G opamp_1/m28/G 6.76292f
+C281 bandgap_0/Ve1 Rgn 0.30184f
+C282 opamp_0/m31_m32/c_m32_0/D opamp_0/mr3/D 1.15858f
+C283 opamp_1/m12/S opamp_1/m24/G 0.27737f
+C284 opamp_1/m24/G opamp_1/Vout 4.18404f
+C285 opamp_0/m9_m10/D10 opamp_0/m22/G 0.24156f
+C286 bandgap_0/Vg3 bandgap_0/Vg2 1.70652f
+C287 Vref bandgap_0/bandgap_m3_3/S 1.58665f
+C288 opamp_0/m12/S opamp_0/m9_m10/D 0.28136f
+C289 opamp_0/m9_m10/D10 opamp_0/m28/G 0.43368f
+C290 opamp_0/mr3/D opamp_0/m1_m2/c_m1_0/S 1.75321f
+C291 opamp_0/m12/S opamp_0/m14/G 5.03216f
+C292 opamp_0/m12/S Vp 0.12241f
+C293 bandgap_0/Ve1 opamp_1/Vout 0.12832f
+C294 opamp_1/m14/S opamp_1/m14/G 3.72585f
+C295 bandgap_0/Vg5 GND 2.1438f
+C296 bandgap_0/Vs5 GND 2.49782f
+C297 bandgap_0/Vg2 GND 7.85455f
+C298 Vref GND 30.19204f
+C299 bandgap_0/Vg1 GND 3.88824f
+C300 bandgap_0/bandgap_m1_1/S GND 14.37511f
+C301 bandgap_0/bandgap_m3_3/S GND 3.67662f
+C302 bandgap_0/Vg10 GND 5.78886f
+C303 bandgap_0/Vg3 GND 8.31276f
+C304 bandgap_0/Ve1 GND 77.24265f
+C305 bandgap_0/bandgap_m7_0/li_79_190# GND 0.13332f ; **FLOATING
+C306 bandgap_0/bandgap_m7_0/li_2203_508# GND 0.1357f ; **FLOATING
+C307 bandgap_0/bandgap_m7_0/li_79_826# GND 0.12883f ; **FLOATING
+C308 bandgap_0/bandgap_m7_0/li_2206_1144# GND 0.133f ; **FLOATING
+C309 bandgap_0/bandgap_m7_0/li_79_1462# GND 0.12876f ; **FLOATING
+C310 bandgap_0/bandgap_m7_0/li_2206_1780# GND 0.13258f ; **FLOATING
+C311 bandgap_0/bandgap_m7_0/li_79_2096# GND 0.12902f ; **FLOATING
+C312 bandgap_0/bandgap_m7_0/li_2204_2416# GND 0.12971f ; **FLOATING
+C313 bandgap_0/bandgap_m7_0/li_76_2734# GND 0.13742f ; **FLOATING
+C314 bandgap_0/Vg12 GND 21.0844f
+C315 opamp_1/m9_m10/D10 GND 2.48767f
+C316 opamp_1/m27/G GND 8.70978f
+C317 opamp_1/m28/G GND 41.36596f
+C318 opamp_1/m22/G GND 3.02865f
+C319 opamp_1/mr3/G GND 0.42862f
+C320 opamp_1/m1_m2/c_m1_0/S GND 1.11474f
+C321 opamp_1/mr3/D GND 18.13955f
+C322 opamp_1/Vout GND 43.43199f
+C323 opamp_1/m26/G GND 16.32562f
+C324 opamp_1/m9_m10/D GND 2.01789f
+C325 opamp_1/m14/G GND 1.15693f
+C326 opamp_1/m25/G GND 6.5666f
+C327 opamp_1/m3_m4/c_m1_0/S GND 1.09052f
+C328 opamp_1/m24/G GND 0.83284f
+C329 opamp_1/m12/S GND 0.61601f
+C330 Rgn GND 10.20494f
+C331 opamp_1/m14/S GND 0.66502f
+C332 opamp_1/m33_m30/m30/S GND 1.55862f
+C333 Vn GND 2.60986f
+C334 opamp_1/m5_m6/D GND 0.1659f
+C335 opamp_1/m31_m32/c_m32_0/D GND 0.75548f
+C336 opamp_1/m7_m8/D GND 0.16601f
+C337 opamp_0/m9_m10/D10 GND 2.48824f
+C338 opamp_0/m27/G GND 9.13514f
+C339 opamp_0/m28/G GND 41.77371f
+C340 opamp_0/m22/G GND 3.03287f
+C341 opamp_0/mr3/G GND 0.42862f
+C342 opamp_0/m1_m2/c_m1_0/S GND 1.11474f
+C343 opamp_0/mr3/D GND 18.17239f
+C344 Vout GND 42.18865f
+C345 opamp_0/m26/G GND 16.3232f
+C346 opamp_0/m9_m10/D GND 2.018f
+C347 opamp_0/m14/G GND 1.15693f
+C348 opamp_0/m25/G GND 6.5661f
+C349 opamp_0/m3_m4/c_m1_0/S GND 1.09052f
+C350 opamp_0/m24/G GND 0.83284f
+C351 opamp_0/m12/S GND 0.61601f
+C352 Rgp GND 10.93328f
+C353 opamp_0/m14/S GND 0.66502f
+C354 opamp_0/m33_m30/m30/S GND 1.55862f
+C355 Vp GND 2.80088f
+C356 opamp_0/m5_m6/D GND 0.1659f
+C357 VDD GND 0.24998p
+C358 opamp_0/m31_m32/c_m32_0/D GND 0.75561f
+C359 opamp_0/m7_m8/D GND 0.16601f
+C360 Vmid GND 0.42175f
+.ends

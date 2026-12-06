@@ -14,16 +14,16 @@ node "S" 17 332.3 968 100 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 node "G" 401 1274.52 954 788 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 354574 6876 12720 452 0 0 0 0 0 0 0 0 0 0
 node "D" 18 359.799 116 958 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4440 268 47774 1938 0 0 0 0 0 0 0 0 0 0
 substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-cap "D" "S" 7.75516
+cap "S" "D" 7.75516
 cap "G" "D" 193.606
-cap "B" "G" 9.62264
+cap "G" "B" 9.62264
 cap "G" "S" 208.796
-cap "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_358_n333#" "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_100_n333#" -107.95
-cap "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/w_n616_n630#" "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_158_n430#" -87.7397
-cap "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/w_n616_n630#" "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_100_n333#" 52.618
-cap "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_100_n333#" "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_158_n430#" 312.241
-cap "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_358_n333#" "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/w_n616_n630#" 46.2213
+cap "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/w_n616_n630#" "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_358_n333#" 46.2213
 cap "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_358_n333#" "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_158_n430#" 290.522
+cap "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_100_n333#" "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_358_n333#" -107.95
+cap "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/w_n616_n630#" "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_158_n430#" -87.7397
+cap "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_100_n333#" "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/w_n616_n630#" 52.618
+cap "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_100_n333#" "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_158_n430#" 312.241
 merge "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/VSUBS" "VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 merge "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_358_n333#" "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_n158_n333#" -155.987 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2910 -310 0 0 0 0 0 0 0 0 0 0
 merge "sky130_fd_pr__pfet_g5v0d10v5_E5YWRV_0/a_n158_n333#" "S"

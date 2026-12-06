@@ -14,16 +14,16 @@ node "D" 0 54.4016 526 908 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
 node "B" 108 130.904 524 -2 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 8640 604 0 0 0 0 0 0 0 0 0 0 0 0
 node "G" 16 162.561 944 934 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 11956 440 6720 332 0 0 0 0 0 0 0 0 0 0
 substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-cap "D" "B" 0.0498464
-cap "S" "B" 5.55927
-cap "S" "D" 3.38889
 cap "G" "D" 2.39298
-cap "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/B" "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/S1" -6.81208
-cap "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/G0" "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/D0" 22.2123
-cap "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/B" "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/D0" -5.66381
-cap "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/D0" "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/S1" -3.38889
-cap "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/B" "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/G0" 47.5352
+cap "B" "S" 5.55927
+cap "B" "D" 0.0498464
+cap "D" "S" 3.38889
+cap "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/D0" "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/G0" 22.2123
 cap "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/G0" "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/S1" 8.30275
+cap "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/G0" "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/B" 47.5352
+cap "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/D0" "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/S1" -3.38889
+cap "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/D0" "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/B" -5.66381
+cap "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/S1" "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/B" -6.81208
 merge "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/B" "VSUBS" -152.168 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -8640 -604 0 0 0 0 0 0 0 0 0 0 0 0
 merge "VSUBS" "B"
 merge "sky130_fd_pr__nfet_g5v0d10v5_26NRES_0/D0" "D" -64.4646 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -4148 -312 0 0 0 0 0 0 0 0 0 0
